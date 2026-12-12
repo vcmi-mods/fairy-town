@@ -1,68 +1,68 @@
 {
-  "fairy-town.03reformation:ftL_Selvia": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.03reformation:ftA_Kylina": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.03reformation:ftC_ftMia": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Moon Deer and Sun Deers by 1 and their Attack and Defense skills by 20% for every 3 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Moon Deer and Sun Deers by 1 and their Attack and Defense skills by 20% for every 3 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.03reformation:ftE_Sheli": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.03reformation:ftF_Siniri": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.03reformation:ftI_Vanessa": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Faes and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down).",
-        "tooltip": "Increases the Speed of Faes and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down)."
-      }
-    }
-  }
+	"fairy-town.03reformation:ftL_Selvia" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.03reformation:ftA_Kylina" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.03reformation:ftC_ftMia" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Moon Deer and Sun Deers by 1 and their Attack and Defense skills by 20% for every 3 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Moon Deer and Sun Deers by 1 and their Attack and Defense skills by 20% for every 3 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.03reformation:ftE_Sheli" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.03reformation:ftF_Siniri" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.03reformation:ftI_Vanessa" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Faes and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down).",
+				"tooltip" : "Increases the Speed of Faes and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down)."
+			}
+		}
+	}
 }

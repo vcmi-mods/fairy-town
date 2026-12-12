@@ -1,190 +1,190 @@
 {
-  "ftHatchling2": {
-    "name": {
-      "plural": "Rainbow Dragons",
-      "singular": "Rainbow Dragon"
-    },
-    "advMapAmount": {
-      "max": 18,
-      "min": 10
-    },
-    "faction": "fairy",
-    "aiValue": 1075,
-    "attack": 9,
-    "cost": {
-      "gold": 500
-    },
-    "damage": {
-      "max": 15,
-      "min": 10
-    },
-    "defense": 14,
-    "fightValue": 1075,
-    "graphics": {
-      "animation": "fairyClassic/battle/creatures/hatchling2.def",
-      "map": "fairyClassic/map/creatures/maphatchling2.def",
-      "iconSmall": "fairyClassic/iconsSmall/creatures/hatchling2.png",
-      "iconLarge": "fairyClassic/iconsBig/creatures/hatchling2.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 4,
-    "hitPoints": 60,
-    "level": 5,
-    "sound": {
-      "attack": "FAERATTK.wav",
-      "defend": "FAERDFND.wav",
-      "killed": "FAERKILL.wav",
-      "move": "FAERMOVE.wav",
-      "shoot": "FAERSHOT.wav",
-      "wince": "FAERWNCE.wav"
-    },
-    "speed": 7,
-    "abilities": {
-      "flying": {
-        "type": "FLYING"
-      },
-      "castsDispelHelpful": {
-        "type": "ENCHANTER",
-        "subtype": "spell.rainbowDispelHelpful",
-        "val": 3,
-        "addInfo": 3
-      },
-      "casts": {
-        "type": "CASTS",
-        "val": 5
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          4,
-          4,
-          5,
-          5,
-          6
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          6,
-          7
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          3,
-          6,
-          9,
-          12,
-          15,
-          18,
-          21,
-          24,
-          27,
-          30
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_DAMAGE_REDUCTION",
-          "subtype": "any"
-        },
-        "values": [
-          3,
-          5,
-          8,
-          10,
-          13,
-          15,
-          18,
-          20,
-          23,
-          25
-        ]
-      }
-    ]
-  }
+	"ftHatchling2" : {
+		"name" : {
+			"plural" : "Rainbow Dragons",
+			"singular" : "Rainbow Dragon"
+		},
+		"advMapAmount" : {
+			"max" : 18,
+			"min" : 10
+		},
+		"faction" : "fairy",
+		"aiValue" : 1075,
+		"attack" : 9,
+		"cost" : {
+			"gold" : 500
+		},
+		"damage" : {
+			"max" : 15,
+			"min" : 10
+		},
+		"defense" : 14,
+		"fightValue" : 1075,
+		"graphics" : {
+			"animation" : "fairyClassic/battle/creatures/hatchling2.def",
+			"map" : "fairyClassic/map/creatures/maphatchling2.def",
+			"iconSmall" : "fairyClassic/iconsSmall/creatures/hatchling2.png",
+			"iconLarge" : "fairyClassic/iconsBig/creatures/hatchling2.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 4,
+		"hitPoints" : 60,
+		"level" : 5,
+		"sound" : {
+			"attack" : "FAERATTK.wav",
+			"defend" : "FAERDFND.wav",
+			"killed" : "FAERKILL.wav",
+			"move" : "FAERMOVE.wav",
+			"shoot" : "FAERSHOT.wav",
+			"wince" : "FAERWNCE.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"flying" : {
+				"type" : "FLYING"
+			},
+			"castsDispelHelpful" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.rainbowDispelHelpful",
+				"val" : 3,
+				"addInfo" : 3
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 5
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					5,
+					6
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "any"
+				},
+				"values" : [
+					3,
+					5,
+					8,
+					10,
+					13,
+					15,
+					18,
+					20,
+					23,
+					25
+				]
+			}
+		]
+	}
 }

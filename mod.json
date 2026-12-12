@@ -1,24 +1,52 @@
 {
-  "name": "Fairy Legacy Collection",
-  "description": "Five historical editions of Fairy Town for VCMI 1.8: Classic, Renaissance, Highlands, Reformation and Modern. Modern is the default edition. Enable exactly one edition at a time.",
-  "author": "Ben Yan, New Fairy Team, Kuririn, zeryss, Draeganfire, avatar",
-  "version": "3.0.0",
-  "modType": "Town",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "polish": {
-    "name": "Fairy Legacy Collection",
-    "description": "Pięć historycznych edycji Fairy Town dla VCMI 1.8: Classic, Renaissance, Highlands, Reformation i Modern. Modern jest domyślną edycją. Włącz tylko jedną edycję naraz."
-  },
-  "changelog": {
-    "3.0.0": [
-      "Combine five historical Fairy Town editions in one mutually exclusive collection, including rediscovered Classic (v1.2.1).",
-      "Update configurations and battle mechanics for VCMI 1.8.",
-      "Review creature balance, Stack Experience, commanders, spells, buildings and hero specialties.",
-      "Add optional HotA Game Balance compatibility to each edition.",
-      "Complete creature wiki and correct English descriptions; preserve existing translations for Weblate.",
-      "Convert BMP resources losslessly to PNG and resolve resource collisions."
-    ]
-  }
+	"name" : "Fairy Legacy Collection",
+	"description" : "Five historical editions of Fairy Town for VCMI 1.8: Classic, Renaissance, Highlands, Reformation and Modern. Modern is the default edition. Enable exactly one edition at a time.",
+	"author" : "Ben Yan, New Fairy Team, Kuririn, zeryss, Draeganfire, avatar",
+	"version" : "3.0.0",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"polish" : {
+		"name" : "Fairy Legacy Collection",
+		"description" : "Pięć historycznych edycji Fairy Town dla VCMI 1.8: Classic, Renaissance, Highlands, Reformation i Modern. Modern jest domyślną edycją. Włącz tylko jedną edycję naraz.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"changelog" : {
+		"3.0.0" : [
+			"Combine five historical Fairy Town editions in one mutually exclusive collection, including rediscovered Classic (v1.2.1).",
+			"Update configurations and battle mechanics for VCMI 1.8.",
+			"Review creature balance, Stack Experience, commanders, spells, buildings and hero specialties.",
+			"Add optional HotA Game Balance compatibility to each edition.",
+			"Complete creature wiki and correct English descriptions; preserve existing translations for Weblate.",
+			"Convert BMP resources losslessly to PNG and resolve resource collisions."
+		]
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	},
+	"ukrainian" : {
+		"translations" : [
+			"translation/ukrainian.json"
+		]
+	}
 }

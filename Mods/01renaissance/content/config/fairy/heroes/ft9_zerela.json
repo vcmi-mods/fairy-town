@@ -1,36 +1,30 @@
 {
-	"ftI_Zerela" :
-	{
+	"ftI_Zerela" : {
 		"class" : "warden",
 		"female" : true,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Vanessa",
 			"biography" : "Vanessa is one of the bravest fairies in the land. She leads her grassland cousins on some of the most daring missions, inspiring them to greatness in battle.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the Speed of Fays and Faeries by 1 and their Attack and Defense by 5% of base values for every completed hero level.",
 				"tooltip" : "{Fays}\r\n\r\nIncreases the Speed of Fays and Faeries by 1 and their Attack and Defense by 5% of base values for every completed hero level.",
 				"name" : "Fays"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fairy/heroes/velkyn/UN32Dark.png",
 			"specialtyLarge" : "fairy/heroes/velkyn/UN44Dark.png",
 			"large" : "fairy/heroes/velkyn/hpl296.png",
 			"small" : "fairy/heroes/velkyn/hps296.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "ftFairy1",
 				"max" : 30,
@@ -47,8 +41,7 @@
 				"min" : 10
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,12 +49,11 @@
 			{
 				"level" : "basic",
 				"skill" : "luck"
-				}
+			}
 		],
 
-		"specialty":
-			{
-				"creature" : "ftFairy1"
-			}
+		"specialty" : {
+			"creature" : "ftFairy1"
+		}
 	}
 }

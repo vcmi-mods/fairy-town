@@ -1,185 +1,185 @@
 {
-  "ftNoble2": {
-    "name": {
-      "plural": "Royal Fairies",
-      "singular": "Royal Fairy"
-    },
-    "advMapAmount": {
-      "max": 28,
-      "min": 14
-    },
-    "faction": "fairy",
-    "aiValue": 470,
-    "attack": 7,
-    "cost": {
-      "gold": 300
-    },
-    "damage": {
-      "max": 9,
-      "min": 5
-    },
-    "defense": 5,
-    "fightValue": 315,
-    "graphics": {
-      "animation": "fairyClassic/battle/creatures/fnoble2.def",
-      "map": "fairyClassic/map/creatures/mapfnoble2.def",
-      "iconSmall": "fairyClassic/iconsSmall/creatures/fnoble2.png",
-      "iconLarge": "fairyClassic/iconsBig/creatures/fnoble2.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1.25,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 9,
-    "hitPoints": 18,
-    "level": 3,
-    "upgrades": [
-      "ftNoble3"
-    ],
-    "sound": {
-      "attack": "PIXIATTK.wav",
-      "defend": "fairyClassic/pixiesat.wav",
-      "killed": "fairyClassic/pixiedie.wav",
-      "move": "fairyClassic/fairy_lp.wav",
-      "wince": "fairyClassic/pixiehit.wav"
-    },
-    "speed": 10,
-    "abilities": {
-      "canFly": {
-        "type": "FLYING"
-      },
-      "additionalAttack": {
-        "type": "ADDITIONAL_ATTACK",
-        "val": 1
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          1,
-          1,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4,
-          5,
-          5
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          3,
-          6,
-          9,
-          12,
-          15,
-          18,
-          21,
-          24,
-          27,
-          30
-        ]
-      },
-      {
-        "bonus": {
-          "type": "DEFENSIVE_STANCE"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          3,
-          3,
-          4,
-          4
-        ]
-      }
-    ]
-  }
+	"ftNoble2" : {
+		"name" : {
+			"plural" : "Royal Fairies",
+			"singular" : "Royal Fairy"
+		},
+		"advMapAmount" : {
+			"max" : 28,
+			"min" : 14
+		},
+		"faction" : "fairy",
+		"aiValue" : 470,
+		"attack" : 7,
+		"cost" : {
+			"gold" : 300
+		},
+		"damage" : {
+			"max" : 9,
+			"min" : 5
+		},
+		"defense" : 5,
+		"fightValue" : 315,
+		"graphics" : {
+			"animation" : "fairyClassic/battle/creatures/fnoble2.def",
+			"map" : "fairyClassic/map/creatures/mapfnoble2.def",
+			"iconSmall" : "fairyClassic/iconsSmall/creatures/fnoble2.png",
+			"iconLarge" : "fairyClassic/iconsBig/creatures/fnoble2.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 9,
+		"hitPoints" : 18,
+		"level" : 3,
+		"upgrades" : [
+			"ftNoble3"
+		],
+		"sound" : {
+			"attack" : "PIXIATTK.wav",
+			"defend" : "fairyClassic/pixiesat.wav",
+			"killed" : "fairyClassic/pixiedie.wav",
+			"move" : "fairyClassic/fairy_lp.wav",
+			"wince" : "fairyClassic/pixiehit.wav"
+		},
+		"speed" : 10,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
+			},
+			"additionalAttack" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "DEFENSIVE_STANCE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4
+				]
+			}
+		]
+	}
 }

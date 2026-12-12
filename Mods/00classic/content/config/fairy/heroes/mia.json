@@ -1,56 +1,56 @@
 {
-  "ftMia": {
-    "class": "hunter",
-    "female": true,
-    "texts": {
-      "name": "Mia",
-      "biography": "It is said that Mia was born with a love of the finer things. Whenver she is in town, she and her troops can be found in the marketplace, and the coffers are always fuller when she leaves.",
-      "specialty": {
-        "description": "Produces 350 gold per day.",
-        "tooltip": "{+350 Gold}\n\nProduces 350 gold per day.",
-        "name": "+350 Gold"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/malla/UN32Engi.png",
-      "specialtyLarge": "fairyClassic/heroes/malla/UN44Engi.png",
-      "large": "fairyClassic/heroes/malla/hpl289.png",
-      "small": "fairyClassic/heroes/malla/hps289.png"
-    },
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 7,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "archery"
-      },
-      {
-        "level": "basic",
-        "skill": "ballistics"
-      },
-      {
-        "level": "basic",
-        "skill": "artillery"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "bonus0": {
-          "type": "GENERATE_RESOURCE",
-          "subtype": "resource.gold",
-          "val": 350
-        }
-      }
-    }
-  }
+	"ftMia" : {
+		"class" : "hunter",
+		"female" : true,
+		"texts" : {
+			"name" : "Mia",
+			"biography" : "It is said that Mia was born with a love of the finer things. Whenver she is in town, she and her troops can be found in the marketplace, and the coffers are always fuller when she leaves.",
+			"specialty" : {
+				"description" : "Produces 350 gold per day.",
+				"tooltip" : "{+350 Gold}\n\nProduces 350 gold per day.",
+				"name" : "+350 Gold"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/malla/UN32Engi.png",
+			"specialtyLarge" : "fairyClassic/heroes/malla/UN44Engi.png",
+			"large" : "fairyClassic/heroes/malla/hpl289.png",
+			"small" : "fairyClassic/heroes/malla/hps289.png"
+		},
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 7,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "archery"
+			},
+			{
+				"level" : "basic",
+				"skill" : "ballistics"
+			},
+			{
+				"level" : "basic",
+				"skill" : "artillery"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"bonus0" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 350
+				}
+			}
+		}
+	}
 }

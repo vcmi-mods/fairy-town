@@ -1,193 +1,193 @@
 {
-  "frySolarPower": {
-    "type": "ability",
-    "name": "Solar Power",
-    "school": {
-      "air": false,
-      "earth": false,
-      "fire": false,
-      "water": false
-    },
-    "targetType": "CREATURE",
-    "targetCondition": {
-      "anyOf": {
-        "fairy-town.03reformation:creature.ftMoonDeer2": "absolute"
-      }
-    },
-    "level": 1,
-    "power": 10,
-    "defaultGainChance": 0,
-    "gainChance": {},
-    "animation": {
-      "affect": [
-        "fairy/spells/frysp1.def"
-      ]
-    },
-    "flags": {
-      "positive": true
-    },
-    "sounds": {
-      "cast": "BLESS"
-    },
-    "graphics": {
-      "iconEffect": "fairy/spells/fryspell1.png"
-    },
-    "levels": {
-      "base": {
-        "range": "0-1",
-        "power": 10,
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "lifeEater": {
-            "type": "core:timed",
-            "cumulative": true,
-            "bonus": {
-              "boostAttack": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.attack",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              },
-              "boostDefense": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.defence",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              }
-            }
-          }
-        },
-        "description": "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
-      },
-      "none": {
-        "range": "0-1",
-        "power": 10,
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "lifeEater": {
-            "type": "core:timed",
-            "cumulative": true,
-            "bonus": {
-              "boostAttack": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.attack",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              },
-              "boostDefense": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.defence",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              }
-            }
-          }
-        },
-        "description": "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
-      },
-      "basic": {
-        "range": "0-1",
-        "power": 10,
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "lifeEater": {
-            "type": "core:timed",
-            "cumulative": true,
-            "bonus": {
-              "boostAttack": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.attack",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              },
-              "boostDefense": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.defence",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              }
-            }
-          }
-        },
-        "description": "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
-      },
-      "advanced": {
-        "range": "0-1",
-        "power": 10,
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "lifeEater": {
-            "type": "core:timed",
-            "cumulative": true,
-            "bonus": {
-              "boostAttack": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.attack",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              },
-              "boostDefense": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.defence",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              }
-            }
-          }
-        },
-        "description": "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
-      },
-      "expert": {
-        "range": "0-1",
-        "power": 10,
-        "cost": 0,
-        "targetModifier": {
-          "smart": true
-        },
-        "battleEffects": {
-          "lifeEater": {
-            "type": "core:timed",
-            "cumulative": true,
-            "bonus": {
-              "boostAttack": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.attack",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              },
-              "boostDefense": {
-                "type": "PRIMARY_SKILL",
-                "subtype": "primarySkill.defence",
-                "val": 10,
-                "valueType": "PERCENT_TO_ALL",
-                "duration": "PERMANENT"
-              }
-            }
-          }
-        },
-        "description": "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
-      }
-    }
-  }
+	"frySolarPower" : {
+		"type" : "ability",
+		"name" : "Solar Power",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"targetType" : "CREATURE",
+		"targetCondition" : {
+			"anyOf" : {
+				"fairy-town.03reformation:creature.ftMoonDeer2" : "absolute"
+			}
+		},
+		"level" : 1,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				"fairy/spells/frysp1.def"
+			]
+		},
+		"flags" : {
+			"positive" : true
+		},
+		"sounds" : {
+			"cast" : "BLESS"
+		},
+		"graphics" : {
+			"iconEffect" : "fairy/spells/fryspell1.png"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0-1",
+				"power" : 10,
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"lifeEater" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"bonus" : {
+							"boostAttack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.attack",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							},
+							"boostDefense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.defence",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							}
+						}
+					}
+				},
+				"description" : "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
+			},
+			"none" : {
+				"range" : "0-1",
+				"power" : 10,
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"lifeEater" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"bonus" : {
+							"boostAttack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.attack",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							},
+							"boostDefense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.defence",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							}
+						}
+					}
+				},
+				"description" : "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
+			},
+			"basic" : {
+				"range" : "0-1",
+				"power" : 10,
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"lifeEater" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"bonus" : {
+							"boostAttack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.attack",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							},
+							"boostDefense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.defence",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							}
+						}
+					}
+				},
+				"description" : "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
+			},
+			"advanced" : {
+				"range" : "0-1",
+				"power" : 10,
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"lifeEater" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"bonus" : {
+							"boostAttack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.attack",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							},
+							"boostDefense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.defence",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							}
+						}
+					}
+				},
+				"description" : "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
+			},
+			"expert" : {
+				"range" : "0-1",
+				"power" : 10,
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"lifeEater" : {
+						"type" : "core:timed",
+						"cumulative" : true,
+						"bonus" : {
+							"boostAttack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.attack",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							},
+							"boostDefense" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "primarySkill.defence",
+								"val" : 10,
+								"valueType" : "PERCENT_TO_ALL",
+								"duration" : "PERMANENT"
+							}
+						}
+					}
+				},
+				"description" : "{Solar Power}\r\n\r\nAffected Sun Deer gain 10% Attack and Defense for the rest of the battle. The effect stacks."
+			}
+		}
+	}
 }

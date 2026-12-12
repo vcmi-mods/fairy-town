@@ -1,184 +1,184 @@
 {
-  "ftWyvern2": {
-    "name": {
-      "plural": "Sprite Queens",
-      "singular": "Sprite Queen"
-    },
-    "advMapAmount": {
-      "max": 10,
-      "min": 5
-    },
-    "faction": "fairy",
-    "aiValue": 1782,
-    "doubleWide": true,
-    "attack": 17,
-    "cost": {
-      "gold": 1000
-    },
-    "damage": {
-      "max": 22,
-      "min": 16
-    },
-    "defense": 14,
-    "fightValue": 1502,
-    "graphics": {
-      "animation": "fairy/battle/creatures/CFar12.def",
-      "map": "fairy/map/creatures/mapfwyvern2.def",
-      "iconSmall": "fairy/iconsSmall/creatures/fay12.png",
-      "iconLarge": "fairy/iconsBig/creatures/fairy12.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 2,
-    "hitPoints": 90,
-    "level": 6,
-    "sound": {
-      "attack": "FDFLSHOT.wav",
-      "defend": "fairy/SQUEWNCE.wav",
-      "killed": "fairy/SQUEKILL.wav",
-      "move": "WUNCMOVE.wav",
-      "wince": "fairy/SQUEWNCE.wav"
-    },
-    "speed": 8,
-    "abilities": {
-      "spellAfterAttack": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "spell.frPacifism",
-        "val": 20
-      },
-      "castsAmount": {
-        "type": "CASTS",
-        "val": 1
-      },
-      "enchant": {
-        "type": "CREATURE_ENCHANT_POWER",
-        "val": 3
-      },
-      "spellpower": {
-        "type": "CREATURE_SPELL_POWER",
-        "val": 200
-      },
-      "canCast": {
-        "type": "SPELLCASTER",
-        "subtype": "spell.counterstrike",
-        "val": 2
-      },
-      "spellResistAura": {
-        "type": "SPELL_RESISTANCE_AURA",
-        "val": 20
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "LEVEL_SPELL_IMMUNITY"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1
-        ]
-      }
-    ]
-  }
+	"ftWyvern2" : {
+		"name" : {
+			"plural" : "Sprite Queens",
+			"singular" : "Sprite Queen"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
+		},
+		"faction" : "fairy",
+		"aiValue" : 1782,
+		"doubleWide" : true,
+		"attack" : 17,
+		"cost" : {
+			"gold" : 1000
+		},
+		"damage" : {
+			"max" : 22,
+			"min" : 16
+		},
+		"defense" : 14,
+		"fightValue" : 1502,
+		"graphics" : {
+			"animation" : "fairy/battle/creatures/CFar12.def",
+			"map" : "fairy/map/creatures/mapfwyvern2.def",
+			"iconSmall" : "fairy/iconsSmall/creatures/fay12.png",
+			"iconLarge" : "fairy/iconsBig/creatures/fairy12.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 2,
+		"hitPoints" : 90,
+		"level" : 6,
+		"sound" : {
+			"attack" : "FDFLSHOT.wav",
+			"defend" : "fairy/SQUEWNCE.wav",
+			"killed" : "fairy/SQUEKILL.wav",
+			"move" : "WUNCMOVE.wav",
+			"wince" : "fairy/SQUEWNCE.wav"
+		},
+		"speed" : 8,
+		"abilities" : {
+			"spellAfterAttack" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.frPacifism",
+				"val" : 20
+			},
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"enchant" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 3
+			},
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 200
+			},
+			"canCast" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.counterstrike",
+				"val" : 2
+			},
+			"spellResistAura" : {
+				"type" : "SPELL_RESISTANCE_AURA",
+				"val" : 20
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	}
 }

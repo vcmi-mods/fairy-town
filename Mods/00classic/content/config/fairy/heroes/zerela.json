@@ -1,54 +1,54 @@
 {
-  "ftZerela": {
-    "class": "warden",
-    "female": false,
-    "texts": {
-      "name": "Zerela",
-      "biography": "Zarela is one of the bravest fairies in the land. She leads her grassland cousins on some of the most daring missions, inspiring them to greatness in battle.",
-      "specialty": {
-        "description": "Increases the Speed of Fairy and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
-        "tooltip": "{Fairies}\n\nIncreases the Speed of Fairy and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
-        "name": "Fairies"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/velkyn/UN32Dark.png",
-      "specialtyLarge": "fairyClassic/heroes/velkyn/UN44Dark.png",
-      "large": "fairyClassic/heroes/velkyn/hpl296.png",
-      "small": "fairyClassic/heroes/velkyn/hps296.png"
-    },
-    "spellbook": [
-      "haste"
-    ],
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "airMagic"
-      }
-    ],
-    "specialty": {
-      "creature": "ftFairy1"
-    }
-  }
+	"ftZerela" : {
+		"class" : "warden",
+		"female" : false,
+		"texts" : {
+			"name" : "Zerela",
+			"biography" : "Zarela is one of the bravest fairies in the land. She leads her grassland cousins on some of the most daring missions, inspiring them to greatness in battle.",
+			"specialty" : {
+				"description" : "Increases the Speed of Fairy and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+				"tooltip" : "{Fairies}\n\nIncreases the Speed of Fairy and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+				"name" : "Fairies"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/velkyn/UN32Dark.png",
+			"specialtyLarge" : "fairyClassic/heroes/velkyn/UN44Dark.png",
+			"large" : "fairyClassic/heroes/velkyn/hpl296.png",
+			"small" : "fairyClassic/heroes/velkyn/hps296.png"
+		},
+		"spellbook" : [
+			"haste"
+		],
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "airMagic"
+			}
+		],
+		"specialty" : {
+			"creature" : "ftFairy1"
+		}
+	}
 }

@@ -1,58 +1,58 @@
 {
-  "ftSeliva": {
-    "class": "warden",
-    "female": false,
-    "texts": {
-      "name": "Seliva",
-      "biography": "Seliva is one of the finest weaponsmiths known. It is said she makes all the weapons for her warriors, and that those weapons make some of the deepest woounds ever seen.",
-      "specialty": {
-        "description": "Increases minimum and maximum damage of friendly creatures by 1.",
-        "tooltip": "{Rage}\n\nIncreases minimum and maximum damage of friendly creatures by 1.",
-        "name": "Rage"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/velve/UN32Blsh.png",
-      "specialtyLarge": "fairyClassic/heroes/velve/UN44Blsh.png",
-      "large": "fairyClassic/heroes/velve/hpl298.png",
-      "small": "fairyClassic/heroes/velve/hps298.png"
-    },
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "fireMagic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "damageBoost": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageBoth",
-          "val": 1,
-          "valueType": "BASE_NUMBER"
-        }
-      }
-    }
-  }
+	"ftSeliva" : {
+		"class" : "warden",
+		"female" : false,
+		"texts" : {
+			"name" : "Seliva",
+			"biography" : "Seliva is one of the finest weaponsmiths known. It is said she makes all the weapons for her warriors, and that those weapons make some of the deepest woounds ever seen.",
+			"specialty" : {
+				"description" : "Increases minimum and maximum damage of friendly creatures by 1.",
+				"tooltip" : "{Rage}\n\nIncreases minimum and maximum damage of friendly creatures by 1.",
+				"name" : "Rage"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/velve/UN32Blsh.png",
+			"specialtyLarge" : "fairyClassic/heroes/velve/UN44Blsh.png",
+			"large" : "fairyClassic/heroes/velve/hpl298.png",
+			"small" : "fairyClassic/heroes/velve/hps298.png"
+		},
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "fireMagic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"damageBoost" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth",
+					"val" : 1,
+					"valueType" : "BASE_NUMBER"
+				}
+			}
+		}
+	}
 }

@@ -1,49 +1,49 @@
 {
-  "rainbowDispelHelpful": {
-    "type": "ability",
-    "targetType": "NO_TARGET",
-    "name": "Rainbow Dispel",
-    "school": {},
-    "level": 0,
-    "power": 0,
-    "gainChance": {},
-    "defaultGainChance": 0,
-    "animation": {
-      "affect": [
-        "C05SPW"
-      ]
-    },
-    "sounds": {
-      "cast": "DISPELL"
-    },
-    "levels": {
-      "base": {
-        "power": 0,
-        "range": "X",
-        "description": "Removes positive spells from all enemies.",
-        "cost": 0,
-        "battleEffects": {
-          "dispel": {
-            "type": "core:dispel",
-            "ignoreImmunity": true,
-            "dispelNegative": false,
-            "dispelNeutral": false,
-            "dispelPositive": true
-          }
-        },
-        "targetModifier": {
-          "smart": true
-        }
-      },
-      "none": {},
-      "basic": {},
-      "advanced": {},
-      "expert": {}
-    },
-    "flags": {
-      "negative": true,
-      "special": true
-    },
-    "targetCondition": {}
-  }
+	"rainbowDispelHelpful" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Rainbow Dispel",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"gainChance" : {},
+		"defaultGainChance" : 0,
+		"animation" : {
+			"affect" : [
+				"C05SPW"
+			]
+		},
+		"sounds" : {
+			"cast" : "DISPELL"
+		},
+		"levels" : {
+			"base" : {
+				"power" : 0,
+				"range" : "X",
+				"description" : "Removes positive spells from all enemies.",
+				"cost" : 0,
+				"battleEffects" : {
+					"dispel" : {
+						"type" : "core:dispel",
+						"ignoreImmunity" : true,
+						"dispelNegative" : false,
+						"dispelNeutral" : false,
+						"dispelPositive" : true
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"negative" : true,
+			"special" : true
+		},
+		"targetCondition" : {}
+	}
 }

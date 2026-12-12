@@ -3,74 +3,130 @@
 		"types" : {
 			"ftFairyCabin" : {
 				"name" : "Arcane Blossom",
-				"creatures" : [[ "ftFairy1" ]],
+				"creatures" : [
+					[
+						"ftFairy1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-1.def",
-						"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"ftArcane" : {
 				"name" : "Alehouse",
-				"creatures" : [[ "ftFench1" ]],
+				"creatures" : [
+					[
+						"ftFench1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-2.def",
-						"mask" : [ "VVV", "VVV", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
 					}
 				}
 			},
 			"ftRiverLodge" : {
 				"name" : "Riverbed Lodge",
-				"creatures" : [[ "ftNoble1" ]],
+				"creatures" : [
+					[
+						"ftNoble1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-3.def",
-						"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"ftPortal" : {
 				"name" : "Breeze Valley",
-				"creatures" : [[ "ftWisp1" ]],
+				"creatures" : [
+					[
+						"ftWisp1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-4.def",
-						"mask" : [ "VVV", "VBB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"ftDragonHatchery" : {
 				"name" : "Harp Stage",
-				"creatures" : [[ "ftHatchling1" ]],
+				"creatures" : [
+					[
+						"ftHatchling1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-5.def",
-						"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"ftDragonNest" : {
 				"name" : "Rainbow Fort",
-				"creatures" : [[ "ftWyvern1" ]],
+				"creatures" : [
+					[
+						"ftWyvern1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-6.def",
-						"mask" : [ "VVV", "VBV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"ftDragonRoost" : {
 				"name" : "Garden of Light",
-				"creatures" : [[ "ftDrag1" ]],
+				"creatures" : [
+					[
+						"ftDrag1"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "fairy/map/dwellings/dwelling-7.def",
-				"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			}

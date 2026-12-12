@@ -1,60 +1,60 @@
 {
-  "ftOla": {
-    "class": "warden",
-    "female": false,
-    "texts": {
-      "name": "Ola",
-      "biography": "One of the finest jewelers in the land, Ola is said to be able to cut a perfect gem from even the most flawed stone.",
-      "specialty": {
-        "description": "Produces 1 gem per day.",
-        "tooltip": "{Gems}\n\nProduces 1 gem per day.",
-        "name": "Gems"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/olath/un32crys.png",
-      "specialtyLarge": "fairyClassic/heroes/olath/un44crys.png",
-      "large": "fairyClassic/heroes/olath/hpl299.png",
-      "small": "fairyClassic/heroes/olath/hps299.png"
-    },
-    "spellbook": [
-      "viewAir"
-    ],
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 8,
-        "min": 3
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 3,
-        "min": 1
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "estates"
-      },
-      {
-        "level": "basic",
-        "skill": "earthMagic"
-      }
-    ],
-    "specialty": {
-      "bonuses": {
-        "bonus0": {
-          "type": "GENERATE_RESOURCE",
-          "subtype": "resource.gems",
-          "val": 1
-        }
-      }
-    }
-  }
+	"ftOla" : {
+		"class" : "warden",
+		"female" : false,
+		"texts" : {
+			"name" : "Ola",
+			"biography" : "One of the finest jewelers in the land, Ola is said to be able to cut a perfect gem from even the most flawed stone.",
+			"specialty" : {
+				"description" : "Produces 1 gem per day.",
+				"tooltip" : "{Gems}\n\nProduces 1 gem per day.",
+				"name" : "Gems"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/olath/un32crys.png",
+			"specialtyLarge" : "fairyClassic/heroes/olath/un44crys.png",
+			"large" : "fairyClassic/heroes/olath/hpl299.png",
+			"small" : "fairyClassic/heroes/olath/hps299.png"
+		},
+		"spellbook" : [
+			"viewAir"
+		],
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 8,
+				"min" : 3
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 3,
+				"min" : 1
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "estates"
+			},
+			{
+				"level" : "basic",
+				"skill" : "earthMagic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"bonus0" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gems",
+					"val" : 1
+				}
+			}
+		}
+	}
 }

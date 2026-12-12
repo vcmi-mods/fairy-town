@@ -1,183 +1,183 @@
 {
-  "ftWyvern1": {
-    "name": {
-      "plural": "Noble Sprites",
-      "singular": "Noble Sprite"
-    },
-    "advMapAmount": {
-      "max": 12,
-      "min": 5
-    },
-    "faction": "fairy",
-    "aiValue": 1394,
-    "doubleWide": true,
-    "attack": 16,
-    "cost": {
-      "gold": 800
-    },
-    "damage": {
-      "max": 20,
-      "min": 16
-    },
-    "defense": 13,
-    "fightValue": 1288,
-    "graphics": {
-      "animation": "fairy/battle/creatures/CFar11.def",
-      "map": "fairy/map/creatures/mapfwyvern1.def",
-      "iconSmall": "fairy/iconsSmall/creatures/fay11.png",
-      "iconLarge": "fairy/iconsBig/creatures/fairy11.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 2,
-    "hitPoints": 80,
-    "level": 6,
-    "upgrades": [
-      "ftWyvern2"
-    ],
-    "sound": {
-      "attack": "FDFLSHOT.wav",
-      "defend": "fairy/SQUEWNCE.wav",
-      "killed": "fairy/SQUEKILL.wav",
-      "move": "WUNCMOVE.wav",
-      "wince": "fairy/SQUEWNCE.wav"
-    },
-    "speed": 6,
-    "abilities": {
-      "spellAfterAttack": {
-        "type": "SPELL_AFTER_ATTACK",
-        "subtype": "spell.frPacifism",
-        "val": 10
-      },
-      "castsAmount": {
-        "type": "CASTS",
-        "val": 1
-      },
-      "enchant": {
-        "type": "CREATURE_ENCHANT_POWER",
-        "val": 2
-      },
-      "spellpower": {
-        "type": "CREATURE_SPELL_POWER",
-        "val": 100
-      },
-      "canCast": {
-        "type": "SPELLCASTER",
-        "subtype": "spell.counterstrike",
-        "val": 1
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          8,
-          9
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          5,
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "LEVEL_SPELL_IMMUNITY"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1
-        ]
-      }
-    ]
-  }
+	"ftWyvern1" : {
+		"name" : {
+			"plural" : "Noble Sprites",
+			"singular" : "Noble Sprite"
+		},
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
+		},
+		"faction" : "fairy",
+		"aiValue" : 1394,
+		"doubleWide" : true,
+		"attack" : 16,
+		"cost" : {
+			"gold" : 800
+		},
+		"damage" : {
+			"max" : 20,
+			"min" : 16
+		},
+		"defense" : 13,
+		"fightValue" : 1288,
+		"graphics" : {
+			"animation" : "fairy/battle/creatures/CFar11.def",
+			"map" : "fairy/map/creatures/mapfwyvern1.def",
+			"iconSmall" : "fairy/iconsSmall/creatures/fay11.png",
+			"iconLarge" : "fairy/iconsBig/creatures/fairy11.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 2,
+		"hitPoints" : 80,
+		"level" : 6,
+		"upgrades" : [
+			"ftWyvern2"
+		],
+		"sound" : {
+			"attack" : "FDFLSHOT.wav",
+			"defend" : "fairy/SQUEWNCE.wav",
+			"killed" : "fairy/SQUEKILL.wav",
+			"move" : "WUNCMOVE.wav",
+			"wince" : "fairy/SQUEWNCE.wav"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"spellAfterAttack" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.frPacifism",
+				"val" : 10
+			},
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"enchant" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 2
+			},
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
+			},
+			"canCast" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.counterstrike",
+				"val" : 1
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "LEVEL_SPELL_IMMUNITY"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	}
 }

@@ -1,54 +1,54 @@
 {
-  "ftLosina": {
-    "class": "warden",
-    "female": false,
-    "texts": {
-      "name": "Losina",
-      "biography": "One of the finest field medics in the kingdom, Losina believes in caring for the health of her troops. She is said to have the best bedside manner in the all the land",
-      "specialty": {
-        "description": "Receives a 5% per level bonus to First Aid skill.",
-        "tooltip": "{First Aid}\n\nReceives a 5% per level bonus to First Aid skill.",
-        "name": "First Aid"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/vlos/un32firs.png",
-      "specialtyLarge": "fairyClassic/heroes/vlos/un44firs.png",
-      "large": "fairyClassic/heroes/vlos/hpl295.png",
-      "small": "fairyClassic/heroes/vlos/hps295.png"
-    },
-    "spellbook": [
-      "cure"
-    ],
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "firstAid"
-      }
-    ],
-    "specialty": {
-      "secondary": "firstAid"
-    }
-  }
+	"ftLosina" : {
+		"class" : "warden",
+		"female" : false,
+		"texts" : {
+			"name" : "Losina",
+			"biography" : "One of the finest field medics in the kingdom, Losina believes in caring for the health of her troops. She is said to have the best bedside manner in the all the land",
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to First Aid skill.",
+				"tooltip" : "{First Aid}\n\nReceives a 5% per level bonus to First Aid skill.",
+				"name" : "First Aid"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/vlos/un32firs.png",
+			"specialtyLarge" : "fairyClassic/heroes/vlos/un44firs.png",
+			"large" : "fairyClassic/heroes/vlos/hpl295.png",
+			"small" : "fairyClassic/heroes/vlos/hps295.png"
+		},
+		"spellbook" : [
+			"cure"
+		],
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "firstAid"
+			}
+		],
+		"specialty" : {
+			"secondary" : "firstAid"
+		}
+	}
 }

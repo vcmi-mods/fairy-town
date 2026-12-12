@@ -1,183 +1,183 @@
 {
-  "ftFairy2": {
-    "name": {
-      "plural": "Grassland Fairies",
-      "singular": "Grassland Fairy"
-    },
-    "advMapAmount": {
-      "max": 30,
-      "min": 20
-    },
-    "faction": "fairy",
-    "aiValue": 95,
-    "attack": 2,
-    "cost": {
-      "gold": 25
-    },
-    "damage": {
-      "max": 3,
-      "min": 1
-    },
-    "defense": 2,
-    "fightValue": 70,
-    "graphics": {
-      "animation": "fairyClassic/battle/creatures/fairy2.def",
-      "map": "fairyClassic/map/creatures/mapfairy2.def",
-      "iconSmall": "fairyClassic/iconsSmall/creatures/fairy2.png",
-      "iconLarge": "fairyClassic/iconsBig/creatures/fairy2.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 20,
-    "hitPoints": 3,
-    "horde": 10,
-    "level": 1,
-    "sound": {
-      "attack": "PIXIATTK.wav",
-      "defend": "PIXIDFND.wav",
-      "killed": "PIXIKILL.wav",
-      "move": "PIXIMOVE.wav",
-      "wince": "PIXIWNCE.wav"
-    },
-    "speed": 9,
-    "abilities": {
-      "noRetaliate": {
-        "type": "BLOCKS_RETALIATION"
-      },
-      "canFly": {
-        "type": "FLYING"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "attack"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "PRIMARY_SKILL",
-          "subtype": "defence"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMin"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "CREATURE_DAMAGE",
-          "subtype": "creatureDamageMax"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACK_HEALTH",
-          "valueType": "PERCENT_TO_BASE"
-        },
-        "values": [
-          5,
-          10,
-          15,
-          20,
-          25,
-          30,
-          35,
-          40,
-          45,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "SPELL_DAMAGE_REDUCTION",
-          "subtype": "any"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          8,
-          10,
-          12,
-          14,
-          16,
-          18,
-          20
-        ]
-      }
-    ]
-  }
+	"ftFairy2" : {
+		"name" : {
+			"plural" : "Grassland Fairies",
+			"singular" : "Grassland Fairy"
+		},
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
+		},
+		"faction" : "fairy",
+		"aiValue" : 95,
+		"attack" : 2,
+		"cost" : {
+			"gold" : 25
+		},
+		"damage" : {
+			"max" : 3,
+			"min" : 1
+		},
+		"defense" : 2,
+		"fightValue" : 70,
+		"graphics" : {
+			"animation" : "fairyClassic/battle/creatures/fairy2.def",
+			"map" : "fairyClassic/map/creatures/mapfairy2.def",
+			"iconSmall" : "fairyClassic/iconsSmall/creatures/fairy2.png",
+			"iconLarge" : "fairyClassic/iconsBig/creatures/fairy2.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 20,
+		"hitPoints" : 3,
+		"horde" : 10,
+		"level" : 1,
+		"sound" : {
+			"attack" : "PIXIATTK.wav",
+			"defend" : "PIXIDFND.wav",
+			"killed" : "PIXIKILL.wav",
+			"move" : "PIXIMOVE.wav",
+			"wince" : "PIXIWNCE.wav"
+		},
+		"speed" : 9,
+		"abilities" : {
+			"noRetaliate" : {
+				"type" : "BLOCKS_RETALIATION"
+			},
+			"canFly" : {
+				"type" : "FLYING"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "attack"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "PRIMARY_SKILL",
+					"subtype" : "defence"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMin"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageMax"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACK_HEALTH",
+					"valueType" : "PERCENT_TO_BASE"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "any"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	}
 }

@@ -1,31 +1,26 @@
 {
-	"ftF_Siniri" :
-	{
+	"ftF_Siniri" : {
 		"class" : "hunter",
 		"female" : true,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Siniri",
 			"biography" : "Siniri is a bit of a celebrity in the world of Fairies. She and her entourage are known as the Royal Gold Fairy brigade.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense by 5% of base values for every 6 completed hero levels, rounded down.",
 				"tooltip" : "{Noble Sprites}\r\n\r\nIncreases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense by 5% of base values for every 6 completed hero levels, rounded down.",
 				"name" : "Noble Sprites"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fairy/heroes/sithyrr/un32ball.png",
 			"specialtyLarge" : "fairy/heroes/sithyrr/un44ball.png",
 			"large" : "fairy/heroes/sithyrr/hpl290.png",
 			"small" : "fairy/heroes/sithyrr/hps290.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "ftFairy1",
 				"max" : 30,
@@ -38,8 +33,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "luck"
@@ -50,9 +44,8 @@
 			}
 		],
 
-		"specialty":
-			{
-				"creature" : "ftWyvern1"
-			}
+		"specialty" : {
+			"creature" : "ftWyvern1"
+		}
 	}
 }

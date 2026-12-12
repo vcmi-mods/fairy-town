@@ -1,66 +1,66 @@
 {
-  "ftElrisa": {
-    "class": "warden",
-    "female": true,
-    "texts": {
-      "name": "Elrisa",
-      "biography": "Elrisa is a teacher of magic school during peacetime. It is said she has memorized every beginner spell ever cast.",
-      "specialty": {
-        "description": "Starts with 15 first-level spells in her spellbook.",
-        "tooltip": "{Scribe}\n\nStarts with 15 first-level spells in her spellbook.",
-        "name": "Scribe"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/suliss/Un32Scri.png",
-      "specialtyLarge": "fairyClassic/heroes/suliss/Un44Scri.png",
-      "large": "fairyClassic/heroes/suliss/hpl293.png",
-      "small": "fairyClassic/heroes/suliss/hps293.png"
-    },
-    "spellbook": [
-      "viewEarth",
-      "bloodlust",
-      "cure",
-      "curse",
-      "dispel",
-      "bless",
-      "haste",
-      "magicArrow",
-      "protectFire",
-      "protectWater",
-      "shield",
-      "slow",
-      "summonBoat",
-      "stoneSkin",
-      "viewAir"
-    ],
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "waterMagic"
-      }
-    ],
-    "specialty": {}
-  }
+	"ftElrisa" : {
+		"class" : "warden",
+		"female" : true,
+		"texts" : {
+			"name" : "Elrisa",
+			"biography" : "Elrisa is a teacher of magic school during peacetime. It is said she has memorized every beginner spell ever cast.",
+			"specialty" : {
+				"description" : "Starts with 15 first-level spells in her spellbook.",
+				"tooltip" : "{Scribe}\n\nStarts with 15 first-level spells in her spellbook.",
+				"name" : "Scribe"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/suliss/Un32Scri.png",
+			"specialtyLarge" : "fairyClassic/heroes/suliss/Un44Scri.png",
+			"large" : "fairyClassic/heroes/suliss/hpl293.png",
+			"small" : "fairyClassic/heroes/suliss/hps293.png"
+		},
+		"spellbook" : [
+			"viewEarth",
+			"bloodlust",
+			"cure",
+			"curse",
+			"dispel",
+			"bless",
+			"haste",
+			"magicArrow",
+			"protectFire",
+			"protectWater",
+			"shield",
+			"slow",
+			"summonBoat",
+			"stoneSkin",
+			"viewAir"
+		],
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			}
+		],
+		"specialty" : {}
+	}
 }

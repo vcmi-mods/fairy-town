@@ -1,101 +1,101 @@
 {
-  "name": "01 - Fairy Renaissance",
-  "description": "New town made by New fairy Team, updated by Turbanellos in 2022.",
-  "author": "Ben Yan, New fairy Team, mod : Kuririn, zeryss, Draeganfire, avatar",
-  "contact": "http://forum.vcmi.eu/index.php",
-  "version": "1.7",
-  "changelog": {
-    "1.7": [
-      "Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
-    ],
-    "1.6": [
-      "Update to vcmi-1.2"
-    ],
-    "1.5": [
-      "Totally reworked town"
-    ],
-    "1.0": [
-      "Initial release"
-    ]
-  },
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "modType": "Town",
-  "chinese": {
-    "name": "01 - 仙境 — Renaissance"
-  },
-  "german": {
-    "name": "01 - Feenwald — Renaissance",
-    "description": "Feenwald Stadt",
-    "translations": [
-      "translation/fairy/german.json"
-    ]
-  },
-  "factions": [
-    "config/fairy/town"
-  ],
-  "creatures": [
-    "config/fairy/creatures/fairy1.json",
-    "config/fairy/creatures/fairy2.json",
-    "config/fairy/creatures/fench1.json",
-    "config/fairy/creatures/fench2.json",
-    "config/fairy/creatures/fnoble1.json",
-    "config/fairy/creatures/fnoble2.json",
-    "config/fairy/creatures/wisp1.json",
-    "config/fairy/creatures/wisp2.json",
-    "config/fairy/creatures/hatchling1.json",
-    "config/fairy/creatures/hatchling2.json",
-    "config/fairy/creatures/fwyvern1.json",
-    "config/fairy/creatures/fwyvern2.json",
-    "config/fairy/creatures/fdrag1.json",
-    "config/fairy/creatures/fdrag2.json",
-    "config/fairy/creatures/StoneAegis.json",
-    "config/fairy/creatures/fcommander.json",
-    "config/fairy/creatures/wiki.json"
-  ],
-  "artifacts": [
-    "config/fairy/artifacts/StoneAegisArt.json"
-  ],
-  "heroClasses": [
-    "config/fairy/classes/diviner.json",
-    "config/fairy/classes/keeper.json"
-  ],
-  "heroes": [
-    "config/fairy/heroes/ft1_kylina.json",
-    "config/fairy/heroes/ft2_meri.json",
-    "config/fairy/heroes/ft3_mia.json",
-    "config/fairy/heroes/ft4_ola.json",
-    "config/fairy/heroes/ft5_sheli.json",
-    "config/fairy/heroes/ft6_siniri.json",
-    "config/fairy/heroes/ft7_sinara.json",
-    "config/fairy/heroes/ft8_uliri.json",
-    "config/fairy/heroes/ft9_zerela.json",
-    "config/fairy/heroes/ft10_abrisa.json",
-    "config/fairy/heroes/ft11_zeria.json",
-    "config/fairy/heroes/ft12_seliva.json",
-    "config/fairy/heroes/ft13_sarisa.json",
-    "config/fairy/heroes/ft14_aarela.json",
-    "config/fairy/heroes/ft15_elrisa.json",
-    "config/fairy/heroes/ft16_arina.json",
-    "config/fairy/heroes/ft17_losina.json"
-  ],
-  "spells": [
-    "config/fairy/spells/fairyspell1.json",
-    "config/fairy/spells/fairyspell2.json",
-    "config/fairy/spells/fairyspell3.json",
-    "config/fairy/spells/shotspell1.json",
-    "config/fairy/spells/moat.json"
-  ],
-  "objects": [
-    "config/fairy/dwellings.json",
-    "config/fairy/banks/FairiesBank.json"
-  ],
-  "keepDisabled": true,
-  "conflicts": [
-    "fairy-town.02highlands",
-    "fairy-town.03reformation",
-    "fairy-town.04modern",
-    "fairy-town.00classic"
-  ]
+	"name" : "01 - Fairy Renaissance",
+	"description" : "New town made by New fairy Team, updated by Turbanellos in 2022.",
+	"author" : "Ben Yan, New fairy Team, mod : Kuririn, zeryss, Draeganfire, avatar",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "1.7",
+	"changelog" : {
+		"1.7" : [
+			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
+		],
+		"1.6" : [
+			"Update to vcmi-1.2"
+		],
+		"1.5" : [
+			"Totally reworked town"
+		],
+		"1.0" : [
+			"Initial release"
+		]
+	},
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"modType" : "Town",
+	"chinese" : {
+		"name" : "01 - 仙境 — Renaissance"
+	},
+	"german" : {
+		"name" : "01 - Feenwald — Renaissance",
+		"description" : "Feenwald Stadt",
+		"translations" : [
+			"translation/fairy/german.json"
+		]
+	},
+	"factions" : [
+		"config/fairy/town"
+	],
+	"creatures" : [
+		"config/fairy/creatures/fairy1.json",
+		"config/fairy/creatures/fairy2.json",
+		"config/fairy/creatures/fench1.json",
+		"config/fairy/creatures/fench2.json",
+		"config/fairy/creatures/fnoble1.json",
+		"config/fairy/creatures/fnoble2.json",
+		"config/fairy/creatures/wisp1.json",
+		"config/fairy/creatures/wisp2.json",
+		"config/fairy/creatures/hatchling1.json",
+		"config/fairy/creatures/hatchling2.json",
+		"config/fairy/creatures/fwyvern1.json",
+		"config/fairy/creatures/fwyvern2.json",
+		"config/fairy/creatures/fdrag1.json",
+		"config/fairy/creatures/fdrag2.json",
+		"config/fairy/creatures/StoneAegis.json",
+		"config/fairy/creatures/fcommander.json",
+		"config/fairy/creatures/wiki.json"
+	],
+	"artifacts" : [
+		"config/fairy/artifacts/StoneAegisArt.json"
+	],
+	"heroClasses" : [
+		"config/fairy/classes/diviner.json",
+		"config/fairy/classes/keeper.json"
+	],
+	"heroes" : [
+		"config/fairy/heroes/ft1_kylina.json",
+		"config/fairy/heroes/ft2_meri.json",
+		"config/fairy/heroes/ft3_mia.json",
+		"config/fairy/heroes/ft4_ola.json",
+		"config/fairy/heroes/ft5_sheli.json",
+		"config/fairy/heroes/ft6_siniri.json",
+		"config/fairy/heroes/ft7_sinara.json",
+		"config/fairy/heroes/ft8_uliri.json",
+		"config/fairy/heroes/ft9_zerela.json",
+		"config/fairy/heroes/ft10_abrisa.json",
+		"config/fairy/heroes/ft11_zeria.json",
+		"config/fairy/heroes/ft12_seliva.json",
+		"config/fairy/heroes/ft13_sarisa.json",
+		"config/fairy/heroes/ft14_aarela.json",
+		"config/fairy/heroes/ft15_elrisa.json",
+		"config/fairy/heroes/ft16_arina.json",
+		"config/fairy/heroes/ft17_losina.json"
+	],
+	"spells" : [
+		"config/fairy/spells/fairyspell1.json",
+		"config/fairy/spells/fairyspell2.json",
+		"config/fairy/spells/fairyspell3.json",
+		"config/fairy/spells/shotspell1.json",
+		"config/fairy/spells/moat.json"
+	],
+	"objects" : [
+		"config/fairy/dwellings.json",
+		"config/fairy/banks/FairiesBank.json"
+	],
+	"keepDisabled" : true,
+	"conflicts" : [
+		"fairy-town.02highlands",
+		"fairy-town.03reformation",
+		"fairy-town.04modern",
+		"fairy-town.00classic"
+	]
 }

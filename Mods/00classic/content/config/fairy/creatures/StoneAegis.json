@@ -1,57 +1,57 @@
 {
-  "ftStoneAegis": {
-    "name": {
-      "plural": "Stone Aegis",
-      "singular": "Stone Aegis"
-    },
-    "faction": "fairy",
-    "level": 0,
-    "aiValue": 2500,
-    "special": true,
-    "attack": 10,
-    "cost": {
-      "gold": 2500
-    },
-    "defense": 10,
-    "fightValue": 2500,
-    "graphics": {
-      "animation": "fairyClassic/battle/creatures/spinner.def",
-      "iconSmall": "fairyClassic/iconsSmall/creatures/spinner.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 0.15,
-        "attack": 1,
-        "idle": 40
-      }
-    },
-    "doubleWide": true,
-    "growth": 0,
-    "hitPoints": 150,
-    "speed": 0,
-    "abilities": {
-      "spellResistAura": {
-        "type": "SPELL_RESISTANCE_AURA",
-        "val": 10
-      },
-      "noRetaliation": {
-        "type": "NO_RETALIATION",
-        "val": 0
-      },
-      "warmachine": {
-        "type": "SIEGE_WEAPON"
-      },
-      "Healer": {
-        "type": "HEALER",
-        "subtype": "firstAid"
-      }
-    },
-    "damage": {
-      "min": 0,
-      "max": 0
-    },
-    "sound": {
-      "killed": "FAIDKILL.wav",
-      "wince": "FAIDWNCE.wav"
-    }
-  }
+	"ftStoneAegis" : {
+		"name" : {
+			"plural" : "Stone Aegis",
+			"singular" : "Stone Aegis"
+		},
+		"faction" : "fairy",
+		"level" : 0,
+		"aiValue" : 2500,
+		"special" : true,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 2500
+		},
+		"defense" : 10,
+		"fightValue" : 2500,
+		"graphics" : {
+			"animation" : "fairyClassic/battle/creatures/spinner.def",
+			"iconSmall" : "fairyClassic/iconsSmall/creatures/spinner.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 0.15,
+				"attack" : 1,
+				"idle" : 40
+			}
+		},
+		"doubleWide" : true,
+		"growth" : 0,
+		"hitPoints" : 150,
+		"speed" : 0,
+		"abilities" : {
+			"spellResistAura" : {
+				"type" : "SPELL_RESISTANCE_AURA",
+				"val" : 10
+			},
+			"noRetaliation" : {
+				"type" : "NO_RETALIATION",
+				"val" : 0
+			},
+			"warmachine" : {
+				"type" : "SIEGE_WEAPON"
+			},
+			"Healer" : {
+				"type" : "HEALER",
+				"subtype" : "firstAid"
+			}
+		},
+		"damage" : {
+			"min" : 0,
+			"max" : 0
+		},
+		"sound" : {
+			"killed" : "FAIDKILL.wav",
+			"wince" : "FAIDWNCE.wav"
+		}
+	}
 }

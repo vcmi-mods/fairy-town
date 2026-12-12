@@ -1,237 +1,237 @@
 {
-  "ftDrag1": {
-    "name": {
-      "plural": "Irises",
-      "singular": "Iris"
-    },
-    "advMapAmount": {
-      "max": 10,
-      "min": 4
-    },
-    "upgrades": [
-      "ftDrag2"
-    ],
-    "faction": "fairy",
-    "aiValue": 3838,
-    "attack": 20,
-    "cost": {
-      "gold": 2600,
-      "gems": 1
-    },
-    "damage": {
-      "max": 40,
-      "min": 36
-    },
-    "defense": 20,
-    "fightValue": 3269,
-    "graphics": {
-      "animation": "fairy/battle/creatures/CFar13.def",
-      "map": "fairy/map/creatures/mapfdrag1.def",
-      "iconSmall": "fairy/iconsSmall/creatures/fay13.png",
-      "iconLarge": "fairy/iconsBig/creatures/fairy13.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 1,
-    "hitPoints": 175,
-    "level": 7,
-    "sound": {
-      "attack": "FAERSHOT.wav",
-      "defend": "ENCHDFND.wav",
-      "killed": "ENCHKILL.wav",
-      "move": "SWRDMOVE.wav",
-      "wince": "fairy/IRISWNCE.wav",
-      "startMoving": "ENCHSHOT.wav",
-      "endMoving": "ENCHSHOT.wav"
-    },
-    "speed": 9,
-    "abilities": {
-      "king2": {
-        "type": "KING",
-        "val": 2,
-        "valueType": "ADDITIVE_VALUE"
-      },
-      "canFly": {
-        "type": "FLYING",
-        "subtype": "movementTeleporting"
-      },
-      "lucky": {
-        "type": "LUCK",
-        "val": 1,
-        "valueType": "AT_LEAST"
-      },
-      "morale": {
-        "type": "MORALE",
-        "val": 1,
-        "valueType": "AT_LEAST"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "type": "HATE",
-          "subtype": "boneDragon"
-        },
-        "values": [
-          70,
-          90,
-          110,
-          130,
-          150,
-          170,
-          190,
-          210,
-          230,
-          250
-        ]
-      },
-      {
-        "bonus": {
-          "type": "HATE",
-          "subtype": "ghostDragon"
-        },
-        "values": [
-          70,
-          90,
-          110,
-          130,
-          150,
-          170,
-          190,
-          210,
-          230,
-          250
-        ]
-      },
-      {
-        "bonus": {
-          "type": "FEARFUL",
-          "valueType": "AT_MOST",
-          "val": 0
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
-      {
-        "bonus": {
-          "type": "RECEPTIVE"
-        },
-        "values": [
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true
-        ]
-      }
-    ]
-  }
+	"ftDrag1" : {
+		"name" : {
+			"plural" : "Irises",
+			"singular" : "Iris"
+		},
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
+		},
+		"upgrades" : [
+			"ftDrag2"
+		],
+		"faction" : "fairy",
+		"aiValue" : 3838,
+		"attack" : 20,
+		"cost" : {
+			"gold" : 2600,
+			"gems" : 1
+		},
+		"damage" : {
+			"max" : 40,
+			"min" : 36
+		},
+		"defense" : 20,
+		"fightValue" : 3269,
+		"graphics" : {
+			"animation" : "fairy/battle/creatures/CFar13.def",
+			"map" : "fairy/map/creatures/mapfdrag1.def",
+			"iconSmall" : "fairy/iconsSmall/creatures/fay13.png",
+			"iconLarge" : "fairy/iconsBig/creatures/fairy13.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 1,
+		"hitPoints" : 175,
+		"level" : 7,
+		"sound" : {
+			"attack" : "FAERSHOT.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "SWRDMOVE.wav",
+			"wince" : "fairy/IRISWNCE.wav",
+			"startMoving" : "ENCHSHOT.wav",
+			"endMoving" : "ENCHSHOT.wav"
+		},
+		"speed" : 9,
+		"abilities" : {
+			"king2" : {
+				"type" : "KING",
+				"val" : 2,
+				"valueType" : "ADDITIVE_VALUE"
+			},
+			"canFly" : {
+				"type" : "FLYING",
+				"subtype" : "movementTeleporting"
+			},
+			"lucky" : {
+				"type" : "LUCK",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
+			},
+			"morale" : {
+				"type" : "MORALE",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "boneDragon"
+				},
+				"values" : [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "ghostDragon"
+				},
+				"values" : [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "FEARFUL",
+					"valueType" : "AT_MOST",
+					"val" : 0
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "RECEPTIVE"
+				},
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	}
 }

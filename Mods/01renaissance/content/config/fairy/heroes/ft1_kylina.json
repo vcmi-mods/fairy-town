@@ -1,31 +1,26 @@
 {
-	"ftA_Kylina" :
-	{
+	"ftA_Kylina" : {
 		"class" : "hunter",
 		"female" : true,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Kylina",
 			"biography" : "Kylina enjoys living with sylphs in breeze valley. She also introduced clan of sylphs to all residents who live in her hometown. She also learned some unique languages to make conversations with sylphs.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense by 5% of base values for every 4 completed hero levels, rounded down.",
 				"tooltip" : "{Sylphs}\r\n\r\nIncreases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense by 5% of base values for every 4 completed hero levels, rounded down.",
 				"name" : "Sylphs"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fairy/heroes/kyorlin/un32drud.png",
 			"specialtyLarge" : "fairy/heroes/kyorlin/un44drud.png",
 			"large" : "fairy/heroes/kyorlin/hpl284.png",
 			"small" : "fairy/heroes/kyorlin/hps284.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "ftFairy1",
 				"max" : 30,
@@ -43,8 +38,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "leadership"
@@ -55,9 +49,8 @@
 			}
 		],
 
-		"specialty":
-			{
-				"creature" : "ftWisp1"
-			}
+		"specialty" : {
+			"creature" : "ftWisp1"
+		}
 	}
 }

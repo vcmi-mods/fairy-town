@@ -1,77 +1,77 @@
 {
-  "fairy-town.01renaissance:ftJ_Abrisa": {
-    "specialty#override": {
-      "spellFixedAdditive": "core:weakness",
-      "spellFixedValues": [
-        -4,
-        -4,
-        -6,
-        -6,
-        -8,
-        -8,
-        -10
-      ]
-    },
-    "texts": {
-      "specialty": {
-        "description": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures.",
-        "tooltip": "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures."
-      }
-    }
-  },
-  "fairy-town.01renaissance:ftA_Kylina": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.01renaissance:ftE_Sheli": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.01renaissance:ftF_Siniri": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.01renaissance:ftG_Sinara": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down).",
-        "tooltip": "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down)."
-      }
-    }
-  },
-  "fairy-town.01renaissance:ftI_Zerela": {
-    "specialty": {
-      "stepSize": 20
-    },
-    "texts": {
-      "specialty": {
-        "description": "Increases the Speed of Fays and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down).",
-        "tooltip": "Increases the Speed of Fays and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down)."
-      }
-    }
-  }
+	"fairy-town.01renaissance:ftJ_Abrisa" : {
+		"specialty#override" : {
+			"spellFixedAdditive" : "core:weakness",
+			"spellFixedValues" : [
+				-4,
+				-4,
+				-6,
+				-6,
+				-8,
+				-8,
+				-10
+			]
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures.",
+				"tooltip" : "Casts Weakness with effect increased by 4 for level 1–2 creatures, by 6 for level 3–4 creatures, by 8 for level 5–6 creatures, and by 10 for level 7 creatures."
+			}
+		}
+	},
+	"fairy-town.01renaissance:ftA_Kylina" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Sylphs and Sylph Mistresses by 1 and their Attack and Defense skills by 20% for every 4 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.01renaissance:ftE_Sheli" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense skills by 20% for every 2 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.01renaissance:ftF_Siniri" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense skills by 20% for every 6 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.01renaissance:ftG_Sinara" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down).",
+				"tooltip" : "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense skills by 20% for every 5 completed hero levels (rounded down)."
+			}
+		}
+	},
+	"fairy-town.01renaissance:ftI_Zerela" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Fays and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down).",
+				"tooltip" : "Increases the Speed of Fays and Faeries by 1 and their Attack and Defense skills by 20% for every 1 completed hero level (rounded down)."
+			}
+		}
+	}
 }

@@ -28,8 +28,8 @@
 		"targetCondition" : {
 			"noneOf" : {
 				"bonus.NON_LIVING" : "absolute",
-				"bonus.MECHANICAL": "absolute",
-				"bonus.GARGOYLE": "absolute",
+				"bonus.MECHANICAL" : "absolute",
+				"bonus.GARGOYLE" : "absolute",
 				"bonus.SIEGE_WEAPON" : "absolute",
 				"bonus.UNDEAD" : "absolute"
 			}

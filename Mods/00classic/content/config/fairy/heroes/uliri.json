@@ -1,47 +1,47 @@
 {
-  "ftUliri": {
-    "class": "hunter",
-    "female": false,
-    "texts": {
-      "name": "Uliri",
-      "biography": "Uliri is said to be one of the toughest generals in the Fairy kingdom. He constantly subjects his troops to the harshest training, toughening them up to be able to take greater and greater amounts of punishment",
-      "specialty": {
-        "description": "Receives a 5% per level bonus to Armorer skill percentage.",
-        "tooltip": "{Armorer}\n\nReceives a 5% per level bonus to Armorer skill percentage.",
-        "name": "Armorer"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/ultrin/Un32Defe.png",
-      "specialtyLarge": "fairyClassic/heroes/ultrin/Un44Defe.png",
-      "large": "fairyClassic/heroes/ultrin/hpl287.png",
-      "small": "fairyClassic/heroes/ultrin/hps287.png"
-    },
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "advanced",
-        "skill": "armorer"
-      }
-    ],
-    "specialty": {
-      "secondary": "armorer"
-    }
-  }
+	"ftUliri" : {
+		"class" : "hunter",
+		"female" : false,
+		"texts" : {
+			"name" : "Uliri",
+			"biography" : "Uliri is said to be one of the toughest generals in the Fairy kingdom. He constantly subjects his troops to the harshest training, toughening them up to be able to take greater and greater amounts of punishment",
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to Armorer skill percentage.",
+				"tooltip" : "{Armorer}\n\nReceives a 5% per level bonus to Armorer skill percentage.",
+				"name" : "Armorer"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/ultrin/Un32Defe.png",
+			"specialtyLarge" : "fairyClassic/heroes/ultrin/Un44Defe.png",
+			"large" : "fairyClassic/heroes/ultrin/hpl287.png",
+			"small" : "fairyClassic/heroes/ultrin/hps287.png"
+		},
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "armorer"
+			}
+		],
+		"specialty" : {
+			"secondary" : "armorer"
+		}
+	}
 }

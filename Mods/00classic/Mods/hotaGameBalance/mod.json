@@ -1,23 +1,23 @@
 {
-  "name": "HotA Game Balance Compatibility",
-  "description": "Adapts the historical Fairy creature specialties and matching spell specialties to HotA Game Balance. Other statistics and specialties remain unchanged.",
-  "author": "Fairy Legacy Collection maintainers",
-  "version": "1.0",
-  "modType": "Compatibility",
-  "compatibility": {
-    "min": "1.8.0"
-  },
-  "depends": [
-    "fairy-town.00classic",
-    "hota.gamebalance.heroes"
-  ],
-  "keepDisabled": true,
-  "heroes": [
-    "config/fairyHotaBalance/heroSpecialties.json"
-  ],
-  "english": {
-    "translations": [
-      "translation/fairyHotaBalanceEnglish.json"
-    ]
-  }
+	"name" : "HotA Game Balance Compatibility",
+	"description" : "Adapts the historical Fairy creature specialties and matching spell specialties to HotA Game Balance. Other statistics and specialties remain unchanged.",
+	"author" : "Fairy Legacy Collection maintainers",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"fairy-town.00classic",
+		"hota.gamebalance.heroes"
+	],
+	"keepDisabled" : true,
+	"heroes" : [
+		"config/fairyHotaBalance/heroSpecialties.json"
+	],
+	"english" : {
+		"translations" : [
+			"translation/fairyHotaBalanceEnglish.json"
+		]
+	}
 }

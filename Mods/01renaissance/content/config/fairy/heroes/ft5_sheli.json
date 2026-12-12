@@ -1,31 +1,26 @@
 {
-	"ftE_Sheli" :
-	{
+	"ftE_Sheli" : {
 		"class" : "hunter",
 		"female" : false,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Waymon",
 			"biography" : "Waymon's homeland are invaded by tricky Redcaps and some Kreegan Demons. He had to become a leader to leprechauns after escaped. Now he becomes the only male hero in Fairy Town.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense by 5% of base values for every 2 completed hero levels, rounded down.",
 				"tooltip" : "{Clauricorns}\r\n\r\nIncreases the Speed of Clauricorns and Leprechauns by 1 and their Attack and Defense by 5% of base values for every 2 completed hero levels, rounded down.",
 				"name" : "Clauricorns"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fairy/heroes/shebali/un32hunt.png",
 			"specialtyLarge" : "fairy/heroes/shebali/un44hunt.png",
 			"large" : "fairy/heroes/shebali/hpl286.png",
 			"small" : "fairy/heroes/shebali/hps286.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "ftFench1",
 				"max" : 7,
@@ -43,8 +38,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -55,9 +49,8 @@
 			}
 		],
 
-		"specialty":
-			{
-				"creature" : "ftFench1"
-			}
+		"specialty" : {
+			"creature" : "ftFench1"
+		}
 	}
 }

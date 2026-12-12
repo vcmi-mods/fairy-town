@@ -1,202 +1,202 @@
 {
-  "ftFairy1": {
-    "name": {
-      "plural": "Fays",
-      "singular": "Fay"
-    },
-    "advMapAmount": {
-      "max": 50,
-      "min": 20
-    },
-    "faction": "fairy",
-    "aiValue": 55,
-    "attack": 2,
-    "cost": {
-      "gold": 25
-    },
-    "damage": {
-      "max": 2,
-      "min": 1
-    },
-    "defense": 2,
-    "fightValue": 40,
-    "graphics": {
-      "animation": "fairy/battle/creatures/CFar01.def",
-      "map": "fairy/map/creatures/mapfairy1.def",
-      "iconSmall": "fairy/iconsSmall/creatures/fay01.png",
-      "iconLarge": "fairy/iconsBig/creatures/fairy01.png",
-      "timeBetweenFidgets": 1,
-      "animationTime": {
-        "walk": 1,
-        "attack": 1,
-        "idle": 10
-      }
-    },
-    "growth": 20,
-    "hitPoints": 3,
-    "horde": 8,
-    "level": 1,
-    "upgrades": [
-      "ftFairy2"
-    ],
-    "sound": {
-      "attack": "PIXIATTK.wav",
-      "defend": "PIXIDFND.wav",
-      "killed": "PIXIKILL.wav",
-      "move": "PIXIMOVE.wav",
-      "wince": "PIXIWNCE.wav"
-    },
-    "speed": 7,
-    "abilities": {
-      "canFly": {
-        "type": "FLYING"
-      }
-    },
-    "stackExperience": [
-      {
-        "bonus": {
-          "subtype": "attack",
-          "type": "PRIMARY_SKILL",
-          "valueType": "BASE_NUMBER"
-        },
-        "values": [
-          0,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "defence",
-          "type": "PRIMARY_SKILL",
-          "valueType": "BASE_NUMBER"
-        },
-        "values": [
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2,
-          3,
-          3
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMin",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "subtype": "creatureDamageMax",
-          "type": "CREATURE_DAMAGE"
-        },
-        "values": [
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          2,
-          2,
-          2,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "STACKS_SPEED"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "bonus": {
-          "type": "HATE",
-          "subtype": "skeleton"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          10,
-          20,
-          30,
-          40,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "HATE",
-          "subtype": "skeletonWarrior"
-        },
-        "values": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          10,
-          20,
-          30,
-          40,
-          50
-        ]
-      },
-      {
-        "bonus": {
-          "type": "MAGIC_RESISTANCE"
-        },
-        "values": [
-          2,
-          4,
-          6,
-          8,
-          10,
-          12,
-          14,
-          16,
-          18,
-          20
-        ]
-      }
-    ]
-  }
+	"ftFairy1" : {
+		"name" : {
+			"plural" : "Fays",
+			"singular" : "Fay"
+		},
+		"advMapAmount" : {
+			"max" : 50,
+			"min" : 20
+		},
+		"faction" : "fairy",
+		"aiValue" : 55,
+		"attack" : 2,
+		"cost" : {
+			"gold" : 25
+		},
+		"damage" : {
+			"max" : 2,
+			"min" : 1
+		},
+		"defense" : 2,
+		"fightValue" : 40,
+		"graphics" : {
+			"animation" : "fairy/battle/creatures/CFar01.def",
+			"map" : "fairy/map/creatures/mapfairy1.def",
+			"iconSmall" : "fairy/iconsSmall/creatures/fay01.png",
+			"iconLarge" : "fairy/iconsBig/creatures/fairy01.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 20,
+		"hitPoints" : 3,
+		"horde" : 8,
+		"level" : 1,
+		"upgrades" : [
+			"ftFairy2"
+		],
+		"sound" : {
+			"attack" : "PIXIATTK.wav",
+			"defend" : "PIXIDFND.wav",
+			"killed" : "PIXIKILL.wav",
+			"move" : "PIXIMOVE.wav",
+			"wince" : "PIXIWNCE.wav"
+		},
+		"speed" : 7,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL",
+					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL",
+					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "skeleton"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "skeletonWarrior"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	}
 }

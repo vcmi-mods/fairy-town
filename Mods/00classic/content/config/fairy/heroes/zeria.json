@@ -1,54 +1,54 @@
 {
-  "ftZeria": {
-    "class": "warden",
-    "female": false,
-    "texts": {
-      "name": "Zeria",
-      "biography": "Zeria was said to have been born in the center of a magic nexus. Whether this is true or rumor is widely speculated upon, but she definately packs a powerful punch with her spells.",
-      "specialty": {
-        "description": "Receives a 5% per level bonus to Sorcery skill percentage.",
-        "tooltip": "{Sorcery}\n\nReceives a 5% per level bonus to Sorcery skill percentage.",
-        "name": "Sorcery"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairyClassic/heroes/ssin/un32sorc.png",
-      "specialtyLarge": "fairyClassic/heroes/ssin/un44sorc.png",
-      "large": "fairyClassic/heroes/ssin/hpl297.png",
-      "small": "fairyClassic/heroes/ssin/hps297.png"
-    },
-    "spellbook": [
-      "magicArrow"
-    ],
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "sorcery"
-      }
-    ],
-    "specialty": {
-      "secondary": "sorcery"
-    }
-  }
+	"ftZeria" : {
+		"class" : "warden",
+		"female" : false,
+		"texts" : {
+			"name" : "Zeria",
+			"biography" : "Zeria was said to have been born in the center of a magic nexus. Whether this is true or rumor is widely speculated upon, but she definately packs a powerful punch with her spells.",
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to Sorcery skill percentage.",
+				"tooltip" : "{Sorcery}\n\nReceives a 5% per level bonus to Sorcery skill percentage.",
+				"name" : "Sorcery"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairyClassic/heroes/ssin/un32sorc.png",
+			"specialtyLarge" : "fairyClassic/heroes/ssin/un44sorc.png",
+			"large" : "fairyClassic/heroes/ssin/hpl297.png",
+			"small" : "fairyClassic/heroes/ssin/hps297.png"
+		},
+		"spellbook" : [
+			"magicArrow"
+		],
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "sorcery"
+			}
+		],
+		"specialty" : {
+			"secondary" : "sorcery"
+		}
+	}
 }

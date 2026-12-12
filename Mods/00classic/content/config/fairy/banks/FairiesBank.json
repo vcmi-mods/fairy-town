@@ -1,184 +1,184 @@
 {
-  "core:creatureBank": {
-    "types": {
-      "ftFairiesBank": {
-        "name": "Fairies Bank",
-        "templates": {
-          "base": {
-            "animation": "fairyClassic/map/banks/Fairies Bank.def",
-            "visitableFrom": [
-              "+++",
-              "+++",
-              "+++"
-            ],
-            "mask": [
-              "VVVV",
-              "VBBV",
-              "BBBB",
-              "VBAB"
-            ],
-            "allowedTerrains": [
-              "subterra",
-              "rough",
-              "dirt",
-              "sand",
-              "lava"
-            ]
-          }
-        },
-        "rmg": {
-          "value": 2000,
-          "rarity": 100
-        },
-        "visitMode": "once",
-        "selectMode": "selectFirst",
-        "guardsLayout": "creatureBankNarrow",
-        "onGuardedMessage": "{Fairies Bank}\r\n\r\nYou have found the garden of fairies, would you like to attack here?",
-        "onVisitedMessage": "{Fairies Bank}\r\n\r\nNow the garden is overgrown with weeds and has not been cleaned for a long time.",
-        "rewards": [
-          {
-            "message": "You have found some resources after searching in the garden.",
-            "appearChance": {
-              "min": 0,
-              "max": 30
-            },
-            "guards": [
-              {
-                "amount": 4,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 4,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 4,
-                "type": "ftFairy1",
-                "upgradeChance": 50
-              },
-              {
-                "amount": 4,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 4,
-                "type": "ftFairy1"
-              }
-            ],
-            "resources": {
-              "crystal": 4,
-              "gems": 4,
-              "gold": 1000
-            }
-          },
-          {
-            "message": "You have found some resources after searching in the garden.",
-            "appearChance": {
-              "min": 30,
-              "max": 60
-            },
-            "guards": [
-              {
-                "amount": 5,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 5,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 5,
-                "type": "ftFairy1",
-                "upgradeChance": 50
-              },
-              {
-                "amount": 5,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 5,
-                "type": "ftFairy1"
-              }
-            ],
-            "resources": {
-              "crystal": 5,
-              "gems": 10,
-              "gold": 1000
-            }
-          },
-          {
-            "message": "You have found some resources after searching in the garden.",
-            "appearChance": {
-              "min": 60,
-              "max": 90
-            },
-            "guards": [
-              {
-                "amount": 7,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 7,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 7,
-                "type": "ftFairy1",
-                "upgradeChance": 50
-              },
-              {
-                "amount": 7,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 7,
-                "type": "ftFairy1"
-              }
-            ],
-            "resources": {
-              "crystal": 5,
-              "gems": 5,
-              "gold": 1000
-            }
-          },
-          {
-            "message": "You have found some resources after searching in the garden.",
-            "appearChance": {
-              "min": 90,
-              "max": 100
-            },
-            "guards": [
-              {
-                "amount": 10,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 10,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 10,
-                "type": "ftFairy1",
-                "upgradeChance": 50
-              },
-              {
-                "amount": 10,
-                "type": "ftFairy1"
-              },
-              {
-                "amount": 10,
-                "type": "ftFairy1"
-              }
-            ],
-            "resources": {
-              "crystal": 5,
-              "gems": 20,
-              "gold": 2000
-            }
-          }
-        ],
-        "aiValue": 1000
-      }
-    }
-  }
+	"core:creatureBank" : {
+		"types" : {
+			"ftFairiesBank" : {
+				"name" : "Fairies Bank",
+				"templates" : {
+					"base" : {
+						"animation" : "fairyClassic/map/banks/Fairies Bank.def",
+						"visitableFrom" : [
+							"+++",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VBBV",
+							"BBBB",
+							"VBAB"
+						],
+						"allowedTerrains" : [
+							"subterra",
+							"rough",
+							"dirt",
+							"sand",
+							"lava"
+						]
+					}
+				},
+				"rmg" : {
+					"value" : 2000,
+					"rarity" : 100
+				},
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "creatureBankNarrow",
+				"onGuardedMessage" : "{Fairies Bank}\r\n\r\nYou have found the garden of fairies, would you like to attack here?",
+				"onVisitedMessage" : "{Fairies Bank}\r\n\r\nNow the garden is overgrown with weeds and has not been cleaned for a long time.",
+				"rewards" : [
+					{
+						"message" : "You have found some resources after searching in the garden.",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 30
+						},
+						"guards" : [
+							{
+								"amount" : 4,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 4,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 4,
+								"type" : "ftFairy1",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 4,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 4,
+								"type" : "ftFairy1"
+							}
+						],
+						"resources" : {
+							"crystal" : 4,
+							"gems" : 4,
+							"gold" : 1000
+						}
+					},
+					{
+						"message" : "You have found some resources after searching in the garden.",
+						"appearChance" : {
+							"min" : 30,
+							"max" : 60
+						},
+						"guards" : [
+							{
+								"amount" : 5,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 5,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 5,
+								"type" : "ftFairy1",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 5,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 5,
+								"type" : "ftFairy1"
+							}
+						],
+						"resources" : {
+							"crystal" : 5,
+							"gems" : 10,
+							"gold" : 1000
+						}
+					},
+					{
+						"message" : "You have found some resources after searching in the garden.",
+						"appearChance" : {
+							"min" : 60,
+							"max" : 90
+						},
+						"guards" : [
+							{
+								"amount" : 7,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 7,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 7,
+								"type" : "ftFairy1",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 7,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 7,
+								"type" : "ftFairy1"
+							}
+						],
+						"resources" : {
+							"crystal" : 5,
+							"gems" : 5,
+							"gold" : 1000
+						}
+					},
+					{
+						"message" : "You have found some resources after searching in the garden.",
+						"appearChance" : {
+							"min" : 90,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"amount" : 10,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 10,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 10,
+								"type" : "ftFairy1",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 10,
+								"type" : "ftFairy1"
+							},
+							{
+								"amount" : 10,
+								"type" : "ftFairy1"
+							}
+						],
+						"resources" : {
+							"crystal" : 5,
+							"gems" : 20,
+							"gold" : 2000
+						}
+					}
+				],
+				"aiValue" : 1000
+			}
+		}
+	}
 }

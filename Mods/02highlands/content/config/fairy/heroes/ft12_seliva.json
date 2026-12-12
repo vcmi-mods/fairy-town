@@ -1,31 +1,26 @@
 {
-	"ftL_Seliva" :
-	{
+	"ftL_Seliva" : {
 		"class" : "warden",
 		"female" : true,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Seliva",
 			"biography" : "Seliva is one of the finest weaponsmiths known. It is said she makes all the weapons for her warriors, and that those weapons make some of the deepest woounds ever seen.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "All creatures in the hero’s army gain +1 minimum and maximum damage.",
 				"tooltip" : "{Rage}\r\n\r\nAll creatures in the hero’s army gain +1 minimum and maximum damage.",
 				"name" : "Rage"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "fairy/heroes/velve/UN32Blsh.png",
 			"specialtyLarge" : "fairy/heroes/velve/UN44Blsh.png",
 			"large" : "fairy/heroes/velve/hpl298.png",
 			"small" : "fairy/heroes/velve/hps298.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "ftFairy1",
 				"max" : 30,
@@ -42,8 +37,7 @@
 				"min" : 4
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -53,15 +47,13 @@
 				"skill" : "learning"
 			}
 		],
-		"specialty":
-		{
-			"bonuses": {
-				"damageBoost" :
-				{
-						"type": "CREATURE_DAMAGE",
-						"subtype": "creatureDamageBoth",
-						"val" : 1,
-						"valueType" : "BASE_NUMBER"
+		"specialty" : {
+			"bonuses" : {
+				"damageBoost" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth",
+					"val" : 1,
+					"valueType" : "BASE_NUMBER"
 				}
 			}
 		}

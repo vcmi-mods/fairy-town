@@ -1,63 +1,63 @@
 {
-  "ftM_Sarisa": {
-    "class": "keeper",
-    "female": true,
-    "texts": {
-      "name": "Sarisa",
-      "biography": "Legend has it Sarisa was born during the worst blizzard the world had ever known. It is said that the gods blessed her during that storm, granting her the ability to blind her enemies the way the storm blinded all caught within it.",
-      "specialty": {
-        "description": "Blind reduces retaliation damage by an additional 3 percentage points against level 1–2 creatures, 2 against level 3–4, and 1 against level 5–6. No extra reduction against level 7.",
-        "tooltip": "{Blind}\r\n\r\nBlind reduces retaliation damage by an additional 3 percentage points against level 1–2 creatures, 2 against level 3–4, and 1 against level 5–6. No extra reduction against level 7.",
-        "name": "Blind"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairy/heroes/ft13_sarisa/blind-spec-small.png",
-      "specialtyLarge": "fairy/heroes/ft13_sarisa/blind-spec-large.png",
-      "small": "fairy/heroes/ft13_sarisa/sarisa-small.png",
-      "large": "fairy/heroes/ft13_sarisa/sarisa-large.png"
-    },
-    "spellbook": [
-      "blind"
-    ],
-    "army": [
-      {
-        "creature": "ftFae1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftClauricorn1",
-        "max": 7,
-        "min": 5
-      },
-      {
-        "creature": "ftMoonDeer1",
-        "max": 5,
-        "min": 3
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "fireMagic"
-      }
-    ],
-    "specialty": {
-      "spellFixedAdditive": "blind",
-      "spellFixedValues": [
-        3,
-        3,
-        2,
-        2,
-        1,
-        1,
-        0
-      ]
-    }
-  }
+	"ftM_Sarisa" : {
+		"class" : "keeper",
+		"female" : true,
+		"texts" : {
+			"name" : "Sarisa",
+			"biography" : "Legend has it Sarisa was born during the worst blizzard the world had ever known. It is said that the gods blessed her during that storm, granting her the ability to blind her enemies the way the storm blinded all caught within it.",
+			"specialty" : {
+				"description" : "Blind reduces retaliation damage by an additional 3 percentage points against level 1–2 creatures, 2 against level 3–4, and 1 against level 5–6. No extra reduction against level 7.",
+				"tooltip" : "{Blind}\r\n\r\nBlind reduces retaliation damage by an additional 3 percentage points against level 1–2 creatures, 2 against level 3–4, and 1 against level 5–6. No extra reduction against level 7.",
+				"name" : "Blind"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairy/heroes/ft13_sarisa/blind-spec-small.png",
+			"specialtyLarge" : "fairy/heroes/ft13_sarisa/blind-spec-large.png",
+			"small" : "fairy/heroes/ft13_sarisa/sarisa-small.png",
+			"large" : "fairy/heroes/ft13_sarisa/sarisa-large.png"
+		},
+		"spellbook" : [
+			"blind"
+		],
+		"army" : [
+			{
+				"creature" : "ftFae1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftClauricorn1",
+				"max" : 7,
+				"min" : 5
+			},
+			{
+				"creature" : "ftMoonDeer1",
+				"max" : 5,
+				"min" : 3
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "fireMagic"
+			}
+		],
+		"specialty" : {
+			"spellFixedAdditive" : "blind",
+			"spellFixedValues" : [
+				3,
+				3,
+				2,
+				2,
+				1,
+				1,
+				0
+			]
+		}
+	}
 }

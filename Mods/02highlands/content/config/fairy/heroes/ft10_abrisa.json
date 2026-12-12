@@ -1,54 +1,54 @@
 {
-  "ftJ_Abrisa": {
-    "class": "warden",
-    "female": true,
-    "texts": {
-      "name": "Danielle",
-      "biography": "Danielle travelled from Evlee to the fairyland by using her boat. Her skill for Navigation is outstanding, even someone suspects her was an elf pirate.",
-      "specialty": {
-        "description": "Increases the effect of Navigation by 5% per hero level, relative to the skill's normal effect.",
-        "tooltip": "{Navigation}\r\n\r\nIncreases the effect of Navigation by 5% per hero level, relative to the skill's normal effect.",
-        "name": "Navigation"
-      }
-    },
-    "images": {
-      "specialtySmall": "fairy/heroes/jabress/un32weak.png",
-      "specialtyLarge": "fairy/heroes/jabress/un44weak.png",
-      "large": "fairy/heroes/jabress/portrait-large.png",
-      "small": "fairy/heroes/jabress/portrait-small.png"
-    },
-    "spellbook": [
-      "summonBoat"
-    ],
-    "army": [
-      {
-        "creature": "ftFairy1",
-        "max": 30,
-        "min": 20
-      },
-      {
-        "creature": "ftFench1",
-        "max": 10,
-        "min": 8
-      },
-      {
-        "creature": "ftNoble1",
-        "max": 6,
-        "min": 4
-      }
-    ],
-    "skills": [
-      {
-        "level": "basic",
-        "skill": "wisdom"
-      },
-      {
-        "level": "basic",
-        "skill": "navigation"
-      }
-    ],
-    "specialty": {
-      "secondary": "navigation"
-    }
-  }
+	"ftJ_Abrisa" : {
+		"class" : "warden",
+		"female" : true,
+		"texts" : {
+			"name" : "Danielle",
+			"biography" : "Danielle travelled from Evlee to the fairyland by using her boat. Her skill for Navigation is outstanding, even someone suspects her was an elf pirate.",
+			"specialty" : {
+				"description" : "Increases the effect of Navigation by 5% per hero level, relative to the skill's normal effect.",
+				"tooltip" : "{Navigation}\r\n\r\nIncreases the effect of Navigation by 5% per hero level, relative to the skill's normal effect.",
+				"name" : "Navigation"
+			}
+		},
+		"images" : {
+			"specialtySmall" : "fairy/heroes/jabress/un32weak.png",
+			"specialtyLarge" : "fairy/heroes/jabress/un44weak.png",
+			"large" : "fairy/heroes/jabress/portrait-large.png",
+			"small" : "fairy/heroes/jabress/portrait-small.png"
+		},
+		"spellbook" : [
+			"summonBoat"
+		],
+		"army" : [
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftFench1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftNoble1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "navigation"
+			}
+		],
+		"specialty" : {
+			"secondary" : "navigation"
+		}
+	}
 }
