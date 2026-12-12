@@ -1,0 +1,193 @@
+{
+  "ftDrag1": {
+    "name": {
+      "plural": "Night Dragons",
+      "singular": "Night Dragon"
+    },
+    "advMapAmount": {
+      "max": 8,
+      "min": 3
+    },
+    "upgrades": [
+      "ftDrag2"
+    ],
+    "faction": "fairy",
+    "aiValue": 5675,
+    "doubleWide": true,
+    "attack": 20,
+    "cost": {
+      "gold": 3500,
+      "gems": 2
+    },
+    "damage": {
+      "max": 50,
+      "min": 35
+    },
+    "defense": 25,
+    "fightValue": 5275,
+    "graphics": {
+      "animation": "fairyClassic/battle/creatures/fdrag1.def",
+      "map": "fairyClassic/map/creatures/mapfdrag1.def",
+      "iconSmall": "fairyClassic/iconsSmall/creatures/fdrag1.png",
+      "iconLarge": "fairyClassic/iconsBig/creatures/fdrag1.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      }
+    },
+    "growth": 1,
+    "hitPoints": 300,
+    "level": 7,
+    "sound": {
+      "attack": "SWDRATTK.wav",
+      "defend": "SWDRDFND.wav",
+      "killed": "SWDRKILL.wav",
+      "move": "SWDRMOVE.wav",
+      "wince": "SWDRWNCE.wav"
+    },
+    "speed": 8,
+    "abilities": {
+      "canFly": {
+        "type": "FLYING"
+      },
+      "dragon": {
+        "type": "DRAGON_NATURE"
+      },
+      "level spell immunity": {
+        "type": "LEVEL_SPELL_IMMUNITY",
+        "val": 3
+      },
+      "twohexattackbreath": {
+        "type": "TWO_HEX_ATTACK_BREATH"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          1,
+          2,
+          2,
+          3,
+          4,
+          5,
+          6,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15
+        ]
+      },
+      {
+        "bonus": {
+          "type": "ENEMY_DEFENCE_REDUCTION"
+        },
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    ]
+  }
+}

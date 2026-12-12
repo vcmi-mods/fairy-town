@@ -1,0 +1,66 @@
+{
+	"ftN_Warela" : {
+		"class" : "keeper",
+		"female" : true,
+
+		"texts" : {
+			"name" : "Warela",
+			"biography" : "One of Elrisa's best students, Warela is said to be able to cast the most accurate and powerful Magic Arrows in all of Fairydom.",
+			"specialty" : {
+				"description" : "Magic Arrow deals 50% more damage.",
+				"tooltip" : "{Magic Arrow}\r\n\r\nMagic Arrow deals 50% more damage.",
+				"name" : "Magic Arrow"
+			}
+		},
+
+		"images" : {
+			"specialtySmall" : "fairy/heroes/ft14_warela/magic-arrow-spec-small.png",
+			"specialtyLarge" : "fairy/heroes/ft14_warela/magic-arrow-spec-large.png",
+			"large" : "fairy/heroes/ft14_warela/warela-large.png",
+			"small" : "fairy/heroes/ft14_warela/warela-small.png"
+		},
+
+		"spellbook" : [
+			"magicArrow"
+		],
+
+		"army" : [
+			{
+				"creature" : "ftFae1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftClauricorn1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftMoonDeer1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "intelligence"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"magicArrow" : {
+					"subtype" : "magicArrow",
+					"type" : "SPECIFIC_SPELL_DAMAGE",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}

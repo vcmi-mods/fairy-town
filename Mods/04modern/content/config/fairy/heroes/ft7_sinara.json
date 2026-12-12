@@ -1,0 +1,59 @@
+{
+	"ftG_Sinara" : {
+		"class" : "diviner",
+		"female" : true,
+
+		"texts" : {
+			"name" : "Sinara",
+			"biography" : "Sinara is one of the finest weaponsmiths known. It is said she makes all the weapons for her warriors, and that those weapons make some of the deepest woounds ever seen.",
+			"specialty" : {
+				"description" : "All creatures in the hero’s army gain +1 minimum and maximum damage.",
+				"tooltip" : "{Enchanted Weapons}\r\n\r\nAll creatures in the hero’s army gain +1 minimum and maximum damage.",
+				"name" : "Enchanted Weapons"
+			}
+		},
+
+		"images" : {
+			"specialtySmall" : "fairy/heroes/ft7_sinara/enchanted-weapons-spec-small.png",
+			"specialtyLarge" : "fairy/heroes/ft7_sinara/enchanted-weapons-spec-large.png",
+			"small" : "fairy/heroes/ft7_sinara/sinara-small.png",
+			"large" : "fairy/heroes/ft7_sinara/sinara-large.png"
+		},
+
+		"army" : [
+			{
+				"creature" : "ftFae1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftClauricorn1",
+				"max" : 7,
+				"min" : 5
+			},
+			{
+				"creature" : "ftMoonDeer1",
+				"max" : 5,
+				"min" : 3
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "advanced",
+				"skill" : "offence"
+			}
+		],
+
+		"specialty" : {
+			"bonuses" : {
+				"damageBoost" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth",
+					"val" : 1,
+					"valueType" : "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}

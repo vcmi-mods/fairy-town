@@ -1,0 +1,47 @@
+{
+  "ftH_Uliri": {
+    "class": "diviner",
+    "female": true,
+    "texts": {
+      "name": "Uliri",
+      "biography": "Uliri is said to be one of the toughest generals in the Fairy kingdom. He constantly subjects his troops to the harshest training, toughening them up to be able to take greater and greater amounts of punishment",
+      "specialty": {
+        "description": "Increases the effect of Armorer by 5% per hero level, relative to the skill's normal effect.",
+        "tooltip": "{Armorer}\r\n\r\nIncreases the effect of Armorer by 5% per hero level, relative to the skill's normal effect.",
+        "name": "Armorer"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairy/heroes/ft8_uliri/armorer-spec-small.png",
+      "specialtyLarge": "fairy/heroes/ft8_uliri/armorer-spec-large.png",
+      "large": "fairy/heroes/ft8_uliri/uliri-large.png",
+      "small": "fairy/heroes/ft8_uliri/uliri-small.png"
+    },
+    "army": [
+      {
+        "creature": "ftFae1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftClauricorn1",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "creature": "ftMoonDeer1",
+        "max": 6,
+        "min": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "advanced",
+        "skill": "armorer"
+      }
+    ],
+    "specialty": {
+      "secondary": "armorer"
+    }
+  }
+}

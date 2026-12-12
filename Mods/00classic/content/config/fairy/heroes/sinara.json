@@ -1,0 +1,46 @@
+{
+  "ftSinara": {
+    "class": "hunter",
+    "female": true,
+    "texts": {
+      "name": "Sinara",
+      "biography": "Sinara has a heart of gold, and a voice that is said to make the flower and rainbow dragons dance on the winds. They protect her as if she were their greatest treasure.",
+      "specialty": {
+        "description": "Increases the Speed of Flower Dragon and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+        "tooltip": "{Flower Dragons}\n\nIncreases the Speed of Flower Dragon and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+        "name": "Flower Dragons"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairyClassic/heroes/phindara/un32bsrd.png",
+      "specialtyLarge": "fairyClassic/heroes/phindara/un44bsrd.png",
+      "large": "fairyClassic/heroes/phindara/hpl288.png",
+      "small": "fairyClassic/heroes/phindara/hps288.png"
+    },
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftHatchling1",
+        "max": 1,
+        "min": 1
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "scouting"
+      },
+      {
+        "level": "basic",
+        "skill": "pathfinding"
+      }
+    ],
+    "specialty": {
+      "creature": "ftHatchling1"
+    }
+  }
+}

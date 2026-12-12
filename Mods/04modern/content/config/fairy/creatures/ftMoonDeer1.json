@@ -1,0 +1,204 @@
+{
+	"ftMoonDeer1" : {
+		"name" : {
+			"plural" : "Moon Deer",
+			"singular" : "Moon Deer"
+		},
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 12
+		},
+		"faction" : "fairy",
+		"doubleWide" : true,
+		"aiValue" : 227,
+		"attack" : 7,
+		"cost" : {
+			"gold" : 160
+		},
+		"damage" : {
+			"max" : 5,
+			"min" : 3
+		},
+		"defense" : 5,
+		"fightValue" : 208,
+		"graphics" : {
+			"animation" : "fairy/battle/creatures/CFar05.def",
+			"map" : "fairy/map/creatures/mapfnoble1.def",
+			"iconSmall" : "fairy/iconsSmall/creatures/fay05.png",
+			"iconLarge" : "fairy/iconsBig/creatures/fairy05.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
+			}
+		},
+		"growth" : 7,
+		"hitPoints" : 18,
+		"horde" : 3,
+		"level" : 3,
+		"upgrades" : [
+			"ftMoonDeer2"
+		],
+		"sound" : {
+			"attack" : "UNICATTK.wav",
+			"defend" : "UNICDFND.wav",
+			"killed" : "CGORKILL.wav",
+			"move" : "UNICMOVE.wav",
+			"wince" : "CGORWNCE.wav"
+		},
+		"speed" : 6,
+		"abilities" : {
+			"slowImmunity" : {
+				"type" : "SPELL_IMMUNITY",
+				"subtype" : "slow",
+				"addInfo" : 1
+			}
+		},
+		"stackExperience" : [
+			{
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
+				},
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "skeleton"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "skeletonWarrior"
+				},
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "any"
+				},
+				"values" : [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	}
+}

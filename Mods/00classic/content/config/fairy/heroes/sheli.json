@@ -1,0 +1,51 @@
+{
+  "ftSheli": {
+    "class": "hunter",
+    "female": true,
+    "texts": {
+      "name": "Sheli",
+      "biography": "Sheli is the most enchanting fairy of the realm, and the most powerful sorceress. Her fellow Sorceresses and Enchantresses are said to be able to hear her commands as if they were their own thoughts, making them far more deadly in combat.",
+      "specialty": {
+        "description": "Increases the Speed of Fairy Enchantress and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+        "tooltip": "{Fairy Enchantresses}\n\nIncreases the Speed of Fairy Enchantress and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+        "name": "Fairy Enchantresses"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairyClassic/heroes/shebali/un32hunt.png",
+      "specialtyLarge": "fairyClassic/heroes/shebali/un44hunt.png",
+      "large": "fairyClassic/heroes/shebali/hpl286.png",
+      "small": "fairyClassic/heroes/shebali/hps286.png"
+    },
+    "army": [
+      {
+        "creature": "ftFench1",
+        "max": 7,
+        "min": 4
+      },
+      {
+        "creature": "ftFench1",
+        "max": 5,
+        "min": 2
+      },
+      {
+        "creature": "ftFench1",
+        "max": 6,
+        "min": 3
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "logistics"
+      },
+      {
+        "level": "basic",
+        "skill": "archery"
+      }
+    ],
+    "specialty": {
+      "creature": "ftFench1"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Classic restoration (RC3 candidate)
+
+Source: [VCMI] Fairy Town v1.2.1.zip, distributed at https://heroes3wog.net/fairy-town-download/ (listing updated 7 February 2019; internal manifest 1.2). Classic is a collection label. Original author credits are retained.
+
+## Compatibility and preservation
+- Added optional fairy-town.00classic; original four edition IDs unchanged and Modern stays default. Existing edition data unchanged except conflicts; root description/changelog updated.
+- 15 town-recruitable creatures, 2 additional registered ordinary creatures (Witch, Priestess), Stone Aegis and commander; 17 heroes. Original stats, recruitment costs, growth and AI/Fight Values retained (explicit zero damage for Stone Aegis). Standard numeric Stack Experience added, using existing tier curves; no additional rank-specific special abilities. Historic AI/Fight Values, commander progression and special interactions require a separate balance review.
+- Original third-tier upgrade building and Siniri special upgrade retained. Hero specialties migrated to native VCMI 1.8 definitions; eligible specialties have a HotA patch. Old Rainbow Dragon Enchanter value 50 replaced by legal Expert mastery 3, with five casts and three-round cooldown retained. Elder Elm, Enchanted Spire and Mana Shrine have no implemented effects in source; not redesigned. Guardian Statue receives the described siege Spell Power effect, resource silo produces gems; historical Stone Aegis selected as Blacksmith war machine. Horde description reconciled with source numeric growth bonus 10. Old invalid RMG masks corrected; map itself untested and preserved outside Content.
+- 239 BMP-extension images converted pixel-losslessly (including one PNG misnamed BMP), historic media paths isolated from shared woodland assets; two siege tower UI icons sourced from Renaissance and artifact scenario icon reused from Classic. Old unregistered definitions preserved as text outside Content.
+
+## Actual headless tests
+- VCMI 1.8 engine pin 964577d2965ee50ed26e06db5bb209c670377d3d, text-only data, media checks bypassed.
+- Classic standalone: initial validation identified and fixed schema problems; final initialization clean. 34/34 independent AI battles (17 creatures, ranks 0 and 10; before media isolation, which was followed by successful initialization).
+- 6/6 initializations with recovered 7 December HotA/WoG configuration snapshot: five explicit edition selections and default Modern. 2/2 Classic Midnight Dragon vs Sea Dog battles, ranks 0 and 10, with HotA/WoG profile. No unexpected diagnostics in final initializations.
+- Previous four-edition files byte-identical except four manifests adding conflict; root manifest changed. Explicit classic media references resolved statically; no full client rendering. Latest dependency revisions, actual Fairy town generation/siege, third upgrade recruitment/UI, special ability-specific assertions, commander standardization and full estimator-based AI/Fight Value review remain open. This is a working candidate, not final release certification.

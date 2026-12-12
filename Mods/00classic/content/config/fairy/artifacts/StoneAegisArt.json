@@ -1,0 +1,21 @@
+{
+  "stoneAegis": {
+    "type": [
+      "HERO"
+    ],
+    "warMachine": "ftStoneAegis",
+    "class": "SPECIAL",
+    "value": 1500,
+    "slot": "MACH3",
+    "text": {
+      "name": "Stone Aegis",
+      "description": "{Stone Aegis}\n\nOn its turn, select a wounded friendly creature to heal it. Adjacent friendly creatures gain 10% magic resistance.",
+      "event": "You have acquired the Stone Aegis, a healing war machine."
+    },
+    "graphics": {
+      "image": "fairyClassic/iconsSmall/creatures/artifacts/spinner.png",
+      "map": "fairyClassic/map/artifacts/avcnbksm.def",
+      "scenarioBonus": "fairyClassic/iconsSmall/creatures/artifacts/spinner.png"
+    }
+  }
+}

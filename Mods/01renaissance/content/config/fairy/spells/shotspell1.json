@@ -1,0 +1,70 @@
+{
+  "roseBolt": {
+    "type": "ability",
+    "name": "Rose Bolt",
+    "school": {
+      "air": false,
+      "earth": false,
+      "fire": true,
+      "water": false
+    },
+    "level": 5,
+    "power": 10,
+    "defaultGainChance": 0,
+    "gainChance": {
+      "castle": 0,
+      "rampart": 0,
+      "conflux": 0
+    },
+    "animation": {
+      "affect": [
+        "fairy/spells/frysp3.def"
+      ]
+    },
+    "flags": {
+      "damage": true,
+      "negative": true
+    },
+    "graphics": {
+      "iconEffect": "fairy/spells/fryspell3.png"
+    },
+    "sounds": {
+      "cast": "FORTUNE"
+    },
+    "targetType": "CREATURE",
+    "levels": {
+      "base": {
+        "range": "0",
+        "battleEffects": {
+          "directDamage": {
+            "type": "core:damage",
+            "ignoreImmunity": true
+          }
+        },
+        "targetModifier": {
+          "smart": true
+        }
+      },
+      "none": {
+        "description": "{Rose Bolt}\r\n\r\nDeals magical damage to the targeted creature.",
+        "cost": 0,
+        "power": 10
+      },
+      "basic": {
+        "description": "{Rose Bolt}\r\n\r\nDeals magical damage to the targeted creature.",
+        "cost": 0,
+        "power": 10
+      },
+      "advanced": {
+        "description": "{Rose Bolt}\r\n\r\nDeals magical damage to the targeted creature.",
+        "cost": 0,
+        "power": 10
+      },
+      "expert": {
+        "description": "{Rose Bolt}\r\n\r\nDeals magical damage to the targeted creature.",
+        "cost": 0,
+        "power": 10
+      }
+    }
+  }
+}

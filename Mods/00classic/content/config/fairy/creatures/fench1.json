@@ -1,0 +1,212 @@
+{
+  "ftFench1": {
+    "name": {
+      "plural": "Fairy Enchantresses",
+      "singular": "Fairy Enchantress"
+    },
+    "advMapAmount": {
+      "max": 30,
+      "min": 16
+    },
+    "faction": "fairy",
+    "aiValue": 245,
+    "attack": 7,
+    "cost": {
+      "gold": 130
+    },
+    "damage": {
+      "max": 5,
+      "min": 1
+    },
+    "defense": 4,
+    "fightValue": 175,
+    "graphics": {
+      "animation": "fairyClassic/battle/creatures/fench1.def",
+      "map": "fairyClassic/map/creatures/mapfench1.def",
+      "iconSmall": "fairyClassic/iconsSmall/creatures/fench1.png",
+      "iconLarge": "fairyClassic/iconsBig/creatures/fench1.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      },
+      "missile": {
+        "projectile": "fairyClassic/battle/creatures/projectile/zap1.DEF",
+        "attackClimaxFrame": 7,
+        "offset": {
+          "upperX": 38,
+          "upperY": -65,
+          "middleX": 36,
+          "middleY": -59,
+          "lowerX": 21,
+          "lowerY": -50
+        },
+        "frameAngles": [
+          90,
+          72,
+          45,
+          27,
+          0,
+          -27,
+          -45,
+          -72,
+          -90,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "growth": 7,
+    "hitPoints": 16,
+    "level": 2,
+    "upgrades": [
+      "ftFench2"
+    ],
+    "shots": 9,
+    "sound": {
+      "attack": "PIXIATTK.wav",
+      "defend": "PIXIDFND.wav",
+      "killed": "PIXIKILL.wav",
+      "move": "PIXIMOVE.wav",
+      "wince": "PIXIWNCE.wav",
+      "shoot": "PIXIATTK.wav"
+    },
+    "speed": 7,
+    "abilities": {
+      "canShoot": {
+        "type": "SHOOTER"
+      },
+      "noMeleePenalty": {
+        "type": "NO_MELEE_PENALTY"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21,
+          24,
+          27,
+          30
+        ]
+      },
+      {
+        "bonus": {
+          "type": "NO_WALL_PENALTY"
+        },
+        "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      }
+    ]
+  }
+}

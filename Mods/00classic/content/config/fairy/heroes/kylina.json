@@ -1,0 +1,51 @@
+{
+  "ftKylina": {
+    "class": "hunter",
+    "female": true,
+    "texts": {
+      "name": "Kylina",
+      "biography": "Kylina came across a nest of Forest Dragons just as the mother was killed by a Chaos Hydra. Killing the beast, she then took the babies into her care and raised them. She did so well she earned the loyalty of the entire Forest dragon and Swamp dragon kingdom.",
+      "specialty": {
+        "description": "Increases the Speed of Forest Dragon and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+        "tooltip": "{Forest Dragons}\n\nIncreases the Speed of Forest Dragon and its upgrades by 1, and their Attack and Defense by 5% per applicable level step.",
+        "name": "Forest Dragons"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairyClassic/heroes/kyorlin/un32drud.png",
+      "specialtyLarge": "fairyClassic/heroes/kyorlin/un44drud.png",
+      "large": "fairyClassic/heroes/kyorlin/hpl284.png",
+      "small": "fairyClassic/heroes/kyorlin/hps284.png"
+    },
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftFench1",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "creature": "ftWisp1",
+        "max": 5,
+        "min": 2
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "leadership"
+      },
+      {
+        "level": "basic",
+        "skill": "offence"
+      }
+    ],
+    "specialty": {
+      "creature": "ftWisp1"
+    }
+  }
+}

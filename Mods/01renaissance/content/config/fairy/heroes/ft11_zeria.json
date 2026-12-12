@@ -1,0 +1,54 @@
+{
+  "ftK_Zeria": {
+    "class": "warden",
+    "female": true,
+    "texts": {
+      "name": "Zeria",
+      "biography": "Zeria was said to have been born in the center of a magic nexus. Whether this is true or rumor is widely speculated upon, but she definately packs a powerful punch with her spells.",
+      "specialty": {
+        "description": "Increases the effect of Sorcery by 5% per hero level, relative to the skill's normal effect.",
+        "tooltip": "{Sorcery}\r\n\r\nIncreases the effect of Sorcery by 5% per hero level, relative to the skill's normal effect.",
+        "name": "Sorcery"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairy/heroes/ssin/un32sorc.png",
+      "specialtyLarge": "fairy/heroes/ssin/un44sorc.png",
+      "large": "fairy/heroes/ssin/hpl297.png",
+      "small": "fairy/heroes/ssin/hps297.png"
+    },
+    "spellbook": [
+      "magicArrow"
+    ],
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftFench1",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "creature": "ftNoble1",
+        "max": 6,
+        "min": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "sorcery"
+      }
+    ],
+    "specialty": {
+      "secondary": "sorcery"
+    }
+  }
+}

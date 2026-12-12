@@ -1,0 +1,54 @@
+{
+  "ftQ_Losina": {
+    "class": "warden",
+    "female": true,
+    "texts": {
+      "name": "Losina",
+      "biography": "One of the finest field medics in the kingdom, Losina believes in caring for the health of her troops. She is said to have the best bedside manner in the all the land",
+      "specialty": {
+        "description": "Increases the effect of First Aid by 5% per hero level, relative to the skill's normal effect.",
+        "tooltip": "{First Aid}\r\n\r\nIncreases the effect of First Aid by 5% per hero level, relative to the skill's normal effect.",
+        "name": "First Aid"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairy/heroes/vlos/un32firs.png",
+      "specialtyLarge": "fairy/heroes/vlos/un44firs.png",
+      "large": "fairy/heroes/vlos/hpl295.png",
+      "small": "fairy/heroes/vlos/hps295.png"
+    },
+    "spellbook": [
+      "cure"
+    ],
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "firstAidTent",
+        "max": 1,
+        "min": 1
+      },
+      {
+        "creature": "ftNoble1",
+        "max": 7,
+        "min": 5
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "firstAid"
+      }
+    ],
+    "specialty": {
+      "secondary": "firstAid"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+	"ftO_Elrisa" : {
+		"class" : "keeper",
+		"female" : true,
+
+		"texts" : {
+			"name" : "Elrisa",
+			"biography" : "Elrisa is a teacher of magic school during peacetime. It is said she has memorized every beginner spell ever cast.",
+			"specialty" : {
+				"description" : "Starts with a spellbook containing 15 first-level spells.",
+				"tooltip" : "{Scribe}\r\n\r\nStarts with a spellbook containing 15 first-level spells.",
+				"name" : "Scribe"
+			}
+		},
+
+		"images" : {
+			"specialtySmall" : "fairy/heroes/ft15_elrisa/Un32Scri.png",
+			"specialtyLarge" : "fairy/heroes/ft15_elrisa/Un44Scri.png",
+			"large" : "fairy/heroes/ft15_elrisa/hpl293.png",
+			"small" : "fairy/heroes/ft15_elrisa/hps293.png"
+		},
+
+		"spellbook" : [
+			"viewEarth",
+			"bloodlust",
+			"cure",
+			"curse",
+			"dispel",
+			"bless",
+			"haste",
+			"magicArrow",
+			"protectFire",
+			"protectWater",
+			"shield",
+			"slow",
+			"summonBoat",
+			"stoneSkin",
+			"viewAir"
+		],
+
+		"army" : [
+			{
+				"creature" : "ftFae1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftClauricorn1",
+				"max" : 10,
+				"min" : 8
+			},
+			{
+				"creature" : "ftMoonDeer1",
+				"max" : 6,
+				"min" : 4
+			}
+		],
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "waterMagic"
+			}
+		],
+		"specialty" : {}
+	}
+}

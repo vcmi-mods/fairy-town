@@ -1,0 +1,58 @@
+{
+  "ftSiniri": {
+    "class": "hunter",
+    "female": true,
+    "texts": {
+      "name": "Siniri",
+      "biography": "Siniri is a bit of a celebrity in the world of Fairies. She and her entourage are known as the Royal Gold Fairy brigade.",
+      "specialty": {
+        "description": "Can upgrade Royal Fairies to Royal Gold Fairies for 50 gold per creature, without needing a town dwelling.",
+        "tooltip": "{Royal Gold Fairies}\n\nCan upgrade Royal Fairies to Royal Gold Fairies for 50 gold per creature, without needing a town dwelling.",
+        "name": "Royal Gold Fairies"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairyClassic/heroes/sithyrr/un32ball.png",
+      "specialtyLarge": "fairyClassic/heroes/sithyrr/un44ball.png",
+      "large": "fairyClassic/heroes/sithyrr/hpl290.png",
+      "small": "fairyClassic/heroes/sithyrr/hps290.png"
+    },
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftNoble1",
+        "max": 7,
+        "min": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "archery"
+      },
+      {
+        "level": "basic",
+        "skill": "artillery"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "goldFairyUpgrade": {
+          "type": "SPECIAL_UPGRADE",
+          "addInfo": "ftNoble3",
+          "limiters": [
+            {
+              "type": "CREATURE_TYPE_LIMITER",
+              "creature": "ftNoble2",
+              "includeUpgrades": false
+            }
+          ]
+        }
+      }
+    }
+  }
+}

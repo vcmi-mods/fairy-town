@@ -1,0 +1,100 @@
+{
+	"ftCommander": {
+		"special": true,
+		"level": 0,
+		"cost": {
+			"gold": 140
+		},
+		"speed": 4,
+		"hitPoints": 40,
+		"shots": 24,
+		"attack": 5,
+		"defense": 5,
+		"damage": {
+			"min": 6,
+			"max": 12
+		},
+		"fightValue": 130,
+		"aiValue": 156,
+		"advMapAmount": {
+			"min": 16,
+			"max": 25
+		},
+		"growth": 9,
+		"hasDoubleWeek": false,
+		"abilities": {
+			"magicResistance": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 5
+			},
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"enchant": {
+				"type": "CREATURE_ENCHANT_POWER",
+				"val": 1
+			},
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			},
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "fortune",
+				"val": 1
+			}
+		},
+		"name": {
+			"plural": "Fairy Commanders",
+			"singular": "Fairy Commander"
+		},
+		"graphics": {
+			"animation": "fairy/battle/creatures/fcommander.def",
+			"iconSmall": "fairy/iconsSmall/creatures/fcommander.png",
+			"iconLarge": "fairy/iconsBig/creatures/fcommander.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1.3,
+				"attack": 1,
+				"idle": 10
+			},
+			"missile": {
+				"projectile": "CPRZEAX.DEF",
+				"attackClimaxFrame": 7,
+				"offset": {
+					"upperX": 38,
+					"upperY": -65,
+					"middleX": 36,
+					"middleY": -59,
+					"lowerX": 21,
+					"lowerY": -50
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"sound": {
+			"attack": "PIXIATTK.wav",
+			"defend": "PIXIDFND.wav",
+			"killed": "PIXIKILL.wav",
+			"move": "PIXIMOVE.wav",
+			"wince": "PIXIWNCE.wav"
+		},
+		"faction": "fairy",
+		"doubleWide": false
+	}
+}

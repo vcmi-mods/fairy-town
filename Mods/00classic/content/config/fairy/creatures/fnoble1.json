@@ -1,0 +1,185 @@
+{
+  "ftNoble1": {
+    "name": {
+      "plural": "Fairy Nobles",
+      "singular": "Fairy Noble"
+    },
+    "advMapAmount": {
+      "max": 28,
+      "min": 14
+    },
+    "faction": "fairy",
+    "aiValue": 280,
+    "attack": 7,
+    "cost": {
+      "gold": 200
+    },
+    "damage": {
+      "max": 5,
+      "min": 3
+    },
+    "defense": 5,
+    "fightValue": 190,
+    "graphics": {
+      "animation": "fairyClassic/battle/creatures/fnoble1.def",
+      "map": "fairyClassic/map/creatures/mapfnoble1.def",
+      "iconSmall": "fairyClassic/iconsSmall/creatures/fnoble1.png",
+      "iconLarge": "fairyClassic/iconsBig/creatures/fnoble1.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1.25,
+        "attack": 1,
+        "idle": 10
+      }
+    },
+    "growth": 9,
+    "hitPoints": 12,
+    "level": 3,
+    "upgrades": [
+      "ftNoble2"
+    ],
+    "sound": {
+      "attack": "PIXIATTK.wav",
+      "defend": "fairyClassic/pixiesat.wav",
+      "killed": "fairyClassic/pixiedie.wav",
+      "move": "fairyClassic/fairy_lp.wav",
+      "wince": "fairyClassic/pixiehit.wav"
+    },
+    "speed": 10,
+    "abilities": {
+      "canFly": {
+        "type": "FLYING"
+      },
+      "additionalAttack": {
+        "type": "ADDITIONAL_ATTACK",
+        "val": 1
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21,
+          24,
+          27,
+          30
+        ]
+      },
+      {
+        "bonus": {
+          "type": "DEFENSIVE_STANCE"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      }
+    ]
+  }
+}
