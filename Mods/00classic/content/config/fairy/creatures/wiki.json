@@ -1,0 +1,59 @@
+{
+  "ftFairy1": {
+    "description": "{green|Fairy}\n\nFlying.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +3 Attack, +3 Defense, +1 minimum damage, +1 maximum damage, +2 Speed, +50% base HP. 15% spell damage reduction."
+  },
+  "ftFairy2": {
+    "description": "{green|Grassland Fairy}\n\nNo enemy retaliation; Flying.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +3 Attack, +3 Defense, +1 minimum damage, +1 maximum damage, +2 Speed, +50% base HP. 20% spell damage reduction."
+  },
+  "ftFench1": {
+    "description": "{green|Fairy Enchantress}\n\nRanged attack; No melee penalty.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +4 Attack, +4 Defense, +2 minimum damage, +3 maximum damage, +2 Speed, +30% base HP. No wall shooting penalty from rank 8."
+  },
+  "ftFench2": {
+    "description": "{green|Fairy Sorceress}\n\nRanged attack; No melee penalty.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +4 Attack, +4 Defense, +2 minimum damage, +3 maximum damage, +2 Speed, +30% base HP. No wall penalty from rank 7; no distance penalty from rank 10."
+  },
+  "ftWitch": {
+    "description": "{green|Witch}\n\nRanged attack; No melee penalty; Luck bonus.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +5 Attack, +5 Defense, +3 minimum damage, +4 maximum damage, +2 Speed, +30% base HP. No wall shooting penalty from rank 8; hero luck aura unchanged."
+  },
+  "ftPriestess": {
+    "description": "{green|Priestess}\n\nRanged attack; No melee penalty; Immune to spells up to level 3.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +5 Attack, +5 Defense, +3 minimum damage, +4 maximum damage, +2 Speed, +30% base HP. No wall penalty from rank 8; no distance penalty from rank 10; immunity unchanged."
+  },
+  "ftNoble1": {
+    "description": "{green|Fairy Noble}\n\nFlying; Attacks twice.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +5 Attack, +5 Defense, +2 minimum damage, +3 maximum damage, +2 Speed, +30% base HP. +3 Defense while defending."
+  },
+  "ftNoble2": {
+    "description": "{green|Royal Fairy}\n\nFlying; Attacks twice.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +5 Attack, +5 Defense, +2 minimum damage, +3 maximum damage, +2 Speed, +30% base HP. +4 Defense while defending."
+  },
+  "ftNoble3": {
+    "description": "{green|Royal Gold Fairy}\n\nFlying; Attacks twice.\n\nRecruited after the second River Lodge upgrade, or obtained through Siniri’s upgrade specialty.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +5 Attack, +5 Defense, +2 minimum damage, +3 maximum damage, +2 Speed, +30% base HP. +4 Defense while defending; ignores 10% of enemy Defense."
+  },
+  "ftWisp1": {
+    "description": "{green|Forest Dragon}\n\nReturns after striking; Flying.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +6 Attack, +7 Defense, +3 minimum damage, +4 maximum damage, +2 Speed, +30% base HP. No enemy retaliation from rank 10."
+  },
+  "ftWisp2": {
+    "description": "{green|Swamp Dragon}\n\nReturns after striking; Flying.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +6 Attack, +7 Defense, +3 minimum damage, +4 maximum damage, +2 Speed, +30% base HP. No enemy retaliation from rank 8."
+  },
+  "ftHatchling1": {
+    "description": "{green|Flower Dragon}\n\nFlying.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +6 Attack, +7 Defense, +4 minimum damage, +5 maximum damage, +2 Speed, +30% base HP. 25% spell damage reduction."
+  },
+  "ftHatchling2": {
+    "description": "{green|Rainbow Dragon}\n\nFlying; automatically removes positive spell effects from all enemy stacks. Up to five successful casts per battle, with a three-round shared enchanter cooldown. Friendly spell effects and negative effects are left intact.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +6 Attack, +7 Defense, +4 minimum damage, +5 maximum damage, +2 Speed, +30% base HP. 25% spell damage reduction; Rainbow Dispel unchanged."
+  },
+  "ftWyvern1": {
+    "description": "{green|Serpent Dragon}\n\nFlying; 10% chance to cast poison after attacking.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +7 Attack, +7 Defense, +5 minimum damage, +6 maximum damage, +2 Speed, +30% base HP. Poison chance rises from 10% to 20%."
+  },
+  "ftWyvern2": {
+    "description": "{green|Sharkan}\n\nFlying; 18% chance to cast poison after attacking.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +7 Attack, +7 Defense, +5 minimum damage, +6 maximum damage, +2 Speed, +30% base HP. Poison chance rises from 18% to 30%."
+  },
+  "ftDrag1": {
+    "description": "{green|Night Dragon}\n\nFlying; Dragon nature; Immune to spells up to level 3; Two-hex breath attack.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +8 Attack, +8 Defense, +8 minimum damage, +8 maximum damage, +2 Speed, +15% base HP. Ignores 10% of enemy Defense."
+  },
+  "ftDrag2": {
+    "description": "{green|Midnight Dragon}\n\nFlying; Dragon nature; Immune to spells up to level 5; Two-hex breath attack.\n\n{gold|Stack Experience (if enabled)}\nRank 10: +5 Attack, +5 Defense, +6 minimum damage, +6 maximum damage, +1 Speed, +10% base HP. Ignores 10% of enemy Defense."
+  },
+  "ftStoneAegis": {
+    "description": "{green|Stone Aegis}\n\nHealing war machine; cannot retaliate. On its turn, select a wounded friendly creature to heal it. Grants adjacent friendly creatures a 10% magic resistance aura."
+  },
+  "ftCommander": {
+    "description": "{green|Fairy Commander}\n\nWoG-style commander. Starts with 40 HP, 5 Attack and Defense, 6–12 damage and 4 Speed. Reduces spell damage by 5%; can cast basic Counterstrike once per battle for one round. Additional abilities are acquired through commander progression."
+  }
+}

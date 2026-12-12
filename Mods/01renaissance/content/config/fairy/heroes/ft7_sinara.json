@@ -1,0 +1,58 @@
+{
+	"ftG_Sinara" :
+	{
+		"class" : "hunter",
+		"female" : true,
+
+		"texts" :
+		{
+			"name" : "Sinara",
+			"biography" : "Sinara has a heart of gold, and a voice that is said to make butterflies dance on the winds. She is also an excellent musician for playing harp.",
+			"specialty" :
+			{
+				"description" : "Increases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense by 5% of base values for every 5 completed hero levels, rounded down.",
+				"tooltip" : "{Sibyls}\r\n\r\nIncreases the Speed of Sibyls and Enchantresses by 1 and their Attack and Defense by 5% of base values for every 5 completed hero levels, rounded down.",
+				"name" : "Sibyls"
+			}
+		},
+
+		"images" :
+		{
+			"specialtySmall" : "fairy/heroes/phindara/un32bsrd.png",
+			"specialtyLarge" : "fairy/heroes/phindara/un44bsrd.png",
+			"large" : "fairy/heroes/phindara/hpl288.png",
+			"small" : "fairy/heroes/phindara/hps288.png"
+		},
+
+		"army" :
+		[
+			{
+				"creature" : "ftFairy1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftHatchling1",
+				"max" : 2,
+				"min" : 1
+			}
+		],
+
+		"skills" :
+		[
+			{
+				"level" : "basic",
+				"skill" : "scouting"
+			},
+			{
+				"level" : "basic",
+				"skill" : "pathfinding"
+			}
+		],
+
+		"specialty":
+			{
+				"creature" : "ftHatchling1"
+			}
+	}
+}

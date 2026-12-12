@@ -1,0 +1,50 @@
+{
+  "ftFairy1": {
+    "description": "{green|Fay}\n\n{gold|Special abilities: Flying.}\n\nFlies over obstacles in combat, including town walls. Flying does not remove adventure-map terrain penalties.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. From rank 6, deals extra damage to Skeletons and Skeleton Warriors (up to +50% at rank 10). Gains up to 20% magic resistance, which the Orb of Vulnerability can remove."
+  },
+  "ftFairy2": {
+    "description": "{green|Faerie}\n\n{gold|Special abilities: Flying; Slow after attack.}\n\nFlies over obstacles in combat, including town walls. Flying does not remove adventure-map terrain penalties. Has a 20% chance to cast Slow after an attack.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. From rank 6, deals extra damage to Skeletons and Skeleton Warriors (up to +50% at rank 10). Gains up to 20% magic resistance, which the Orb of Vulnerability can remove."
+  },
+  "ftFench1": {
+    "description": "{green|Clauricorn}\n\n{gold|Special abilities: None.}\n\nA melee fighter without innate special abilities.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. From rank 6, deals extra damage to Skeletons and Skeleton Warriors (up to +50% at rank 10). Gains up to 20% magic resistance, which the Orb of Vulnerability can remove."
+  },
+  "ftFench2": {
+    "description": "{green|Leprechaun}\n\n{gold|Special abilities: Fortune; Unbelievable Luck.}\n\nCan cast Advanced Fortune three times per battle, lasting six rounds. Doubles its own positive or negative Luck, up to the normal limits of +3 and −3. This does not double the Luck of other friendly stacks.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. From rank 6, deals extra damage to Skeletons and Skeleton Warriors (up to +50% at rank 10). Gains up to 20% magic resistance, which the Orb of Vulnerability can remove."
+  },
+  "ftNoble1": {
+    "description": "{green|Moon Deer}\n\n{gold|Special abilities: Immune to Slow.}\n\nCannot be affected by Slow, even when the Orb of Vulnerability is present.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. From rank 6, deals extra damage to Skeletons and Skeleton Warriors (up to +50% at rank 10). Gains up to 20% magic resistance, which the Orb of Vulnerability can remove."
+  },
+  "ftNoble2": {
+    "description": "{green|Sun Deer}\n\n{gold|Special abilities: Immune to Slow; Solar Power.}\n\nCannot be affected by Slow, even when the Orb of Vulnerability is present. Each attack has a 20% chance to trigger Solar Power, centered on the target and its adjacent hexes. Affected friendly Sun Deer gain +10% Attack and Defense for the rest of the battle. Successive applications add together.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. From rank 6, deals extra damage to Skeletons and Skeleton Warriors (up to +50% at rank 10). Gains up to 20% magic resistance, which the Orb of Vulnerability can remove."
+  },
+  "ftWisp1": {
+    "description": "{green|Sylph}\n\n{gold|Special abilities: Flying; Mass Air Shield.}\n\nApplies Advanced Air Shield to friendly stacks at the start of combat and refreshes it each round, reducing ranged attack damage by 50%. Multiple sources do not stack. Dispel can remove the effect until the next refresh. When the last bearer is lost, the existing spell remains until it expires or is dispelled.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Gains extra retaliations from rank 5 (up to four extra at rank 10) and attacks all adjacent enemies from rank 7."
+  },
+  "ftWisp2": {
+    "description": "{green|Sylph Mistress}\n\n{gold|Special abilities: Flying; Mass Air Shield; no enemy retaliation.}\n\nApplies Advanced Air Shield to friendly stacks at the start of combat and refreshes it each round, reducing ranged attack damage by 50%. Multiple sources do not stack. Dispel can remove the effect until the next refresh. When the last bearer is lost, the existing spell remains until it expires or is dispelled. Enemies cannot retaliate against its attacks.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Gains extra retaliations from rank 5 (up to four extra at rank 10) and attacks all adjacent enemies from rank 7."
+  },
+  "ftHatchling1": {
+    "description": "{green|Sibyl}\n\n{gold|Special abilities: Ranged attack; no melee or wall penalty; Rose Bolt.}\n\nShoots without a wall penalty and deals full damage in melee. The normal long-range penalty still applies. Rose Bolt affects only the primary ranged target; this edition has no Magic Garland synergy.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Gains immunity to level 1 spells from rank 6. The Orb of Vulnerability can bypass this immunity."
+  },
+  "ftHatchling2": {
+    "description": "{green|Enchantress}\n\n{gold|Special abilities: Ranged attack; no melee or wall penalty; Rose Bolt; Enchanter.}\n\nShoots without a wall penalty and deals full damage in melee. The normal long-range penalty still applies. Rose Bolt affects only the primary ranged target; this edition has no Magic Garland synergy. Automatically casts Expert Bless, Shield or Stone Skin on friendly troops. Each stack has five casts per battle; all Enchanter stacks on the same side share a three-round cooldown. The spells last three rounds.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Gains immunity to level 1 spells from rank 6. The Orb of Vulnerability can bypass this immunity."
+  },
+  "ftWyvern1": {
+    "description": "{green|Noble Sprite}\n\n{gold|Special abilities: Counterstrike; Pacifism.}\n\nCan cast Basic Counterstrike once per battle for 2 rounds. After attacking, has a 10% chance to cast Pacifism for two rounds. Pacified creatures cannot retaliate, shoot or make additional attacks, and are compelled to attack the nearest creature. Siege weapons are immune; normal mind immunities may be bypassed by the Orb of Vulnerability.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Gains immunity to level 1 spells from rank 6. The Orb of Vulnerability can bypass this immunity."
+  },
+  "ftWyvern2": {
+    "description": "{green|Sprite Queen}\n\n{gold|Special abilities: Counterstrike; Pacifism; resistance aura.}\n\nCan cast Advanced Counterstrike once per battle for 3 rounds. After attacking, has a 20% chance to cast Pacifism for two rounds. Pacified creatures cannot retaliate, shoot or make additional attacks, and are compelled to attack the nearest creature. Siege weapons are immune; normal mind immunities may be bypassed by the Orb of Vulnerability. Adjacent friendly stacks gain 20% magic resistance.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Gains immunity to level 1 spells from rank 6. The Orb of Vulnerability can bypass this immunity."
+  },
+  "ftDrag1": {
+    "description": "{green|Iris}\n\n{gold|Special abilities: Teleporting movement; at least +1 Morale and Luck.}\n\nTeleports across obstacles in combat. Has a minimum of +1 Morale and Luck under normal battle conditions. Enemies affected by Advanced or Expert Slayer gain an attack bonus against this creature.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Deals extra damage to Bone Dragons and Ghost Dragons (+70% at rank 1, up to +250% at rank 10). From rank 5, is fearless; from rank 8, gains Receptive (beneficial spells can bypass spell immunity)."
+  },
+  "ftDrag2": {
+    "description": "{green|Aurora}\n\n{gold|Special abilities: Teleporting movement; at least +1 Morale and Luck; Sacred Cure.}\n\nTeleports across obstacles in combat. Has a minimum of +1 Morale and Luck under normal battle conditions. Enemies affected by Advanced or Expert Slayer gain an attack bonus against this creature. Can cast Sacred Cure once per battle: restores 60 HP per living Aurora, permanently resurrects friendly living troops and dispels removable negative spell effects. The healing must be sufficient to restore at least one full creature. Undead, non-living, mechanical and gargoyle units, as well as siege weapons, cannot be targeted, even with the Orb of Vulnerability.\n\n{gold|Stack Experience (if enabled)}\nGains Attack, Defense, damage and speed. Deals extra damage to Bone Dragons and Ghost Dragons (+70% at rank 1, up to +250% at rank 10). From rank 5, is fearless; from rank 8, gains Receptive (beneficial spells can bypass spell immunity)."
+  },
+  "ftCommander": {
+    "description": "{green|Fairy Captain}\n\n{gold|Special abilities: Fortune; spell damage reduction.}\n\nA commander available when the commander mechanic is enabled. Casts Basic Fortune and starts with one cast per battle and 5% spell damage reduction. Uses standard WoG commander progression; flying, shooting and other special skills can be unlocked through advancement. Commander progression is separate from Stack Experience."
+  },
+  "ftStoneAegis": {
+    "description": "{green|Stone Aegis}\n\n{gold|Special abilities: Healing war machine; resistance aura.}\n\nAn immobile war machine with 150 HP. Heals friendly troops using the First Aid mechanism and grants 10% magic resistance to adjacent friendly stacks. Its historical artifact may be equipped in the First Aid slot in supported scenarios; it is not sold by the town blacksmith."
+  }
+}

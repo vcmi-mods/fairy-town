@@ -1,0 +1,56 @@
+{
+	"ftF_Siniri" : {
+		"class" : "diviner",
+		"female" : true,
+
+		"texts" : {
+			"name" : "Siniri",
+			"biography" : "Siniri rose from humble origins to become the most celebrated captain among the Fairies. At her side, the Royal Gold Fairy brigade has become legend, its displays of wingwork drawing crowds from every glade. Veterans whisper that sprites serving under her golden banner fly swifter and strike truer, as if her mere presence lent strength to their gossamer wings.",
+			"specialty" : {
+				"description" : "Increases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense by 5% of base values for every 6 completed hero levels, rounded down.",
+				"tooltip" : "{Noble Sprites}\r\n\r\nIncreases the Speed of Noble Sprites and Sprite Queens by 1 and their Attack and Defense by 5% of base values for every 6 completed hero levels, rounded down.",
+				"name" : "Noble Sprites"
+			}
+		},
+
+		"images" : {
+			"specialtySmall" : "fairy/heroes/ft6_siniri/noble-sprite-spec-small.png",
+			"specialtyLarge" : "fairy/heroes/ft6_siniri/noble-sprite-spec-large.png",
+			"small" : "fairy/heroes/ft6_siniri/siniri-small.png",
+			"large" : "fairy/heroes/ft6_siniri/siniri-large.png"
+		},
+
+		"army" : [
+			{
+				"creature" : "ftFae1",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "ftClauricorn1",
+				"max" : 7,
+				"min" : 5
+			},
+			{
+				"creature" : "ftMoonDeer1",
+				"max" : 5,
+				"min" : 3
+			}
+		],
+
+		"skills" : [
+			{
+				"level" : "basic",
+				"skill" : "offence"
+			},
+			{
+				"level" : "basic",
+				"skill" : "logistics"
+			}
+		],
+
+		"specialty" : {
+			"creature" : "ftNobleSprite1"
+		}
+	}
+}

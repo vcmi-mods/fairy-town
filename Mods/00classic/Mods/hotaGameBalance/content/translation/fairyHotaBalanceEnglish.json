@@ -1,0 +1,14 @@
+{
+  "hero.fairy-town.00classic.ftAbrisa.specialty.description": "Weakness reduces the target's Attack by an additional 4, 6, 8 or 10 points for creature tiers 1–2, 3–4, 5–6 or 7, respectively.",
+  "hero.fairy-town.00classic.ftAbrisa.specialty.tooltip": "{Weakness}\n\nWeakness reduces the target's Attack by an additional 4, 6, 8 or 10 points for creature tiers 1–2, 3–4, 5–6 or 7, respectively.",
+  "hero.fairy-town.00classic.ftKylina.specialty.description": "Increases the Speed of Forest Dragon and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftKylina.specialty.tooltip": "Increases the Speed of Forest Dragon and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftSheli.specialty.description": "Increases the Speed of Fairy Enchantress and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftSheli.specialty.tooltip": "Increases the Speed of Fairy Enchantress and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftSinara.specialty.description": "Increases the Speed of Flower Dragon and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftSinara.specialty.tooltip": "Increases the Speed of Flower Dragon and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftZerela.specialty.description": "Increases the Speed of Fairy and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftZerela.specialty.tooltip": "Increases the Speed of Fairy and its upgrades by 1, and their Attack and Defense by 20% per applicable level step.",
+  "hero.fairy-town.00classic.ftWarela.specialty.description": "Magic Arrow deals 20% extra damage for every hero level step equal to the target creature tier (rounded down). Aarela starts with Teleport and must learn Magic Arrow separately.",
+  "hero.fairy-town.00classic.ftWarela.specialty.tooltip": "{Magic Arrow}\n\nMagic Arrow deals 20% extra damage for every hero level step equal to the target creature tier (rounded down). Aarela starts with Teleport and must learn Magic Arrow separately."
+}

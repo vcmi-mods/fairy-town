@@ -1,0 +1,55 @@
+{
+  "ftWarela": {
+    "class": "warden",
+    "female": false,
+    "texts": {
+      "name": "Aarela",
+      "biography": "One of Elrisa's best students, Aarela is said to be able to cast the most accurate and powerful Magic Arrows in all of Fairydom.",
+      "specialty": {
+        "description": "Magic Arrow deals 5% extra damage for every hero level step equal to the target creature tier (rounded down). Aarela starts with Teleport and must learn Magic Arrow separately.",
+        "tooltip": "{Magic Arrow}\n\nMagic Arrow deals 5% extra damage for every hero level step equal to the target creature tier (rounded down). Aarela starts with Teleport and must learn Magic Arrow separately.",
+        "name": "Magic Arrow"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairyClassic/heroes/wanre/UN32Summ.png",
+      "specialtyLarge": "fairyClassic/heroes/wanre/UN44Summ.png",
+      "large": "fairyClassic/heroes/wanre/hpl294.png",
+      "small": "fairyClassic/heroes/wanre/hps294.png"
+    },
+    "spellbook": [
+      "teleport"
+    ],
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftFench1",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "creature": "ftNoble1",
+        "max": 6,
+        "min": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "wisdom"
+      },
+      {
+        "level": "basic",
+        "skill": "intelligence"
+      }
+    ],
+    "specialty": {
+      "spellScalingPercentage": "magicArrow",
+      "spellScalingVal": 5
+    }
+  }
+}

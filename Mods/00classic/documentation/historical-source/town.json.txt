@@ -1,0 +1,1092 @@
+{
+	"fairy" : {
+		"alignment" : "neutral",
+		"creatureBackground" : { "120px" : "fairy/creature-bg-120px.bmp", "130px" : "fairy/creature-bg-130px.bmp" },
+		"name" : "Fairy",
+		"nativeTerrain" : "grass",
+		"puzzleMap" : {
+			"prefix" : "fairy/puzzle-map/PUZ",
+			"pieces" :
+			[
+{ "index" : 48, "x" : 6,  "y" : 7 },
+{ "index" : 47, "x" : 6,  "y" : 7 },
+{ "index" : 46, "x" : 6,  "y" : 7 },
+{ "index" : 45, "x" : 6,  "y" : 7 },
+{ "index" : 44, "x" : 6,  "y" : 7 },
+{ "index" : 43, "x" : 6,  "y" : 7 },
+{ "index" : 42, "x" : 6,  "y" : 7 },
+{ "index" : 41, "x" : 6,  "y" : 7 },
+{ "index" : 40, "x" : 6,  "y" : 7 },
+{ "index" : 39, "x" : 6,  "y" : 7 },
+{ "index" : 38, "x" : 6,  "y" : 7 },
+{ "index" : 37, "x" : 6,  "y" : 7 },
+{ "index" : 36, "x" : 6,  "y" : 7 },
+{ "index" : 35, "x" : 6,  "y" : 7 },
+{ "index" : 34, "x" : 6,  "y" : 7 },
+{ "index" : 33, "x" : 6,  "y" : 7 },
+{ "index" : 32, "x" : 6,  "y" : 7 },
+{ "index" : 31, "x" : 6,  "y" : 7 },
+{ "index" : 30, "x" : 6,  "y" : 7 },
+{ "index" : 29, "x" : 6,  "y" : 7 },
+{ "index" : 28, "x" : 6,  "y" : 7 },
+{ "index" : 27, "x" : 6,  "y" : 7 },
+{ "index" : 26, "x" : 6,  "y" : 7 },
+{ "index" : 25, "x" : 6,  "y" : 7 },
+{ "index" : 24, "x" : 6,  "y" : 7 },
+{ "index" : 23, "x" : 6,  "y" : 7 },
+{ "index" : 22, "x" : 6,  "y" : 7 },
+{ "index" : 21, "x" : 6,  "y" : 7 },
+{ "index" : 20, "x" : 6,  "y" : 7 },
+{ "index" : 19, "x" : 6,  "y" : 7 },
+{ "index" : 18, "x" : 6,  "y" : 7 },
+{ "index" : 17, "x" : 6,  "y" : 7 },
+{ "index" : 16, "x" : 6,  "y" : 7 },
+{ "index" : 15, "x" : 6,  "y" : 7 },
+{ "index" : 14, "x" : 6,  "y" : 7 },
+{ "index" : 13, "x" : 6,  "y" : 7 },
+{ "index" : 12, "x" : 6,  "y" : 7 },
+{ "index" : 11, "x" : 6,  "y" : 7 },
+{ "index" : 10, "x" : 6,  "y" : 7 },
+{ "index" : 9, "x" : 6,  "y" : 7 },
+{ "index" : 8, "x" : 6,  "y" : 7 },
+{ "index" : 7, "x" : 6,  "y" : 7 },
+{ "index" : 6, "x" : 6,  "y" : 7 },
+{ "index" : 5, "x" : 6,  "y" : 7 },
+{ "index" : 4, "x" : 6,  "y" : 7 },
+{ "index" : 3, "x" : 6,  "y" : 7 },
+{ "index" : 2, "x" : 6,  "y" : 7 },
+{ "index" : 1, "x" : 6,  "y" : 7 }
+			]
+		},
+		"town" : {
+		    "defaultTavern" : 5,
+			"buildings" : {
+				"mageGuild1" :
+				{
+
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 1",
+					"cost" :
+					{
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					},
+					"id" : 0
+				},
+				"mageGuild2" :
+				{
+
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 2",
+					"cost" :
+					{
+						"wood" : 5,
+						"mercury" : 4,
+						"ore" : 5,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4,
+						"gold" : 1000
+					},
+					"id" : 1,
+					"upgrades" : "mageGuild1"
+				},
+				"mageGuild3" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 3",
+					"cost" :
+					{
+						"wood" : 5,
+						"mercury" : 6,
+						"ore" : 5,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6,
+						"gold" : 1000
+					},
+					"id" : 2,
+					"upgrades" : "mageGuild2"
+				},
+								"mageGuild4" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 4",
+					"cost" :
+					{
+						"wood": 5,
+                        "mercury": 8,
+                        "ore": 5,
+                        "sulfur": 8,
+                        "crystal": 8,
+                        "gems": 8,
+                        "gold": 1000
+					},
+					"id" : 3,
+					"upgrades" : "mageGuild3"
+				},
+				"mageGuild5" :
+				{
+					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
+					"name" : "Mage Guild Level 5",
+					"cost" :
+					{
+						"wood": 5,
+                        "mercury": 10,
+                        "ore": 5,
+                        "sulfur": 10,
+                        "crystal": 10,
+                        "gems": 10,
+                        "gold": 1000
+					},
+					"id" : 4,
+					"upgrades" : "mageGuild4"
+				},
+				"tavern" :
+				{
+					"name" : "Tavern",
+					"description" : "The Tavern increases morale for troops defending the city.",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 500
+					},
+					"id" : 5
+				},
+				"dock" :
+				{
+					"name" : "Shipyard",
+					"description" : "The Shipyard allows you to purchase ships.",
+					"cost" :
+					{
+						"wood" : 20,
+						"gold" : 2000
+					},
+					"id" : 6
+				},
+				"fort" :
+				{
+					"name" : "Fort",
+					"description" : "The Fort provides your town with defensive walls.",
+					"cost" :
+					{
+						"wood" : 20,
+						"ore" : 20,
+						"gold" : 5000
+					},
+					"id" : 7
+				},
+				"citadel" :
+				{
+					"name" : "Citadel",
+					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
+					"cost" :
+					{
+						"ore" : 5,
+						"gold" : 2500
+					},
+					"id" : 8,
+					"upgrades" : "fort"
+				},
+				"castle" :
+				{
+					"name" : "Castle",
+					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
+					"cost" :
+					{
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					},
+					"id" : 9,
+					"upgrades" : "citadel"
+				},
+				"villageHall" :
+				{
+					"name" : "Village Hall",
+					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+					"id" : 10,
+					"mode" : "auto"
+				},
+				"townHall" :
+				{
+					"name" : "Town Hall",
+					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
+					"cost" :
+					{
+						"gold" : 2500
+					},
+					"id" : 11,
+					"requires" : [ "tavern" ],
+					"upgrades" : "villageHall"
+				},
+				"cityHall" :
+				{
+					"name" : "City Hall",
+					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
+					"cost" :
+					{
+						"gold" : 5000
+					},
+					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
+					"id" : 12,
+					"upgrades" : "townHall"
+				},
+				"capitol" :
+				{
+					"name" : "Capitol",
+					"description" : "The Capitol earns your kingdom 4000 gold per day.",
+					"cost" :
+					{
+						"gold" : 10000
+					},
+					"id" : 13,
+					"requires" : [ "castle" ],
+					"upgrades" : "cityHall"
+				},
+				"marketplace" :
+				{
+					"name" : "Marketplace",
+					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 500
+					},
+					"id" : 14
+				},
+				"resourceSilo" :
+				{
+					"description" : "The Resource Silo provides you with an additional +1 gems each day.",
+					"name" : "Resource Silo",
+					"cost" :
+					{
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"requires" : [ "marketplace" ],
+					"id" : 15
+				},
+				"blacksmith" :
+				{
+					"description" : "The Blacksmith provides your armies with First Aid Tents.",
+					"name" : "Blacksmith",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 1000
+					},
+					"id" : 16
+				},
+				"horde1" :
+				{
+					"description" : "The Magic Welcome Mat increases Fairy production by 6 per week.",
+					"name" : "Magic Welcome Mat",
+					"cost" :
+					{
+						"gold" : 1000
+					},
+					"id" : 18,
+					"upgrades" : "dwellingLvl1",
+					"requires" : [ "allOf", ["fort"], ["dwellingUpLvl1"] ]
+				},
+				"horde1Upgr" :
+				{
+					"description" : "The Magic Welcome Mat increases Grassland Fairies production by 10 per week.",
+					"name" : "Magic Welcome Mat",
+					"cost" :
+					{
+						"gold" : 1000
+					},
+					"requires" : [ "horde1" ],
+					"upgrades" : "dwellingUpLvl1",
+					"id" : 19,
+					"mode" : "auto"
+				},
+				"boat" :
+				{
+					"description" : "Shipyard allows ships to be built.",
+					"name" : "Shipyard",
+					"id" : 20
+				},
+				"special1" :
+				{
+					"description" : "The Elder Elm increases the Defense by +1 and in future after the mage guild level 3 is built will provide it with level 4 and 5 spells.",
+					"name" : "Elder Elm",
+					"cost" :
+					{
+						"gold" : 1000
+					},
+					"requires" : [ "allOf", ["tavern"], ["fort"], ["townHall"], ["special2"] ],
+					"id" : 17
+				},
+				"special2" :
+				{
+					"description" : "The Enchanted Spire will do something cool if VCMI introduce working special buildings.",
+					"name" : "Enchanted Spire",
+					"cost" :
+					{
+						"gems" : 5,
+						"gold" : 1000
+					},
+					"requires" : [ "fort" ],
+					"id" : 21
+				},
+				"special3" :
+				{
+					"description" : "The Mana Shrine will do something cool if VCMI introduce working special buildings.",
+					"name" : "Mana Shrine",
+					"cost" :
+					{
+						"gems" : 5,
+						"gold" : 1000
+					},
+					"id" : 22
+				},
+				"grail" :
+				{
+					"description" : "The Guardian Statue increases weekly creature generation by 50%, provides your empire with an additional 5000 gold each day, and increases the Power of a garrison hero by +10 when defending against a siege.",
+					"name" : "Guardian Statue",
+					"id" : 26,
+					"mode" : "grail"
+				},
+				"dwellingLvl1" :
+				{
+					"description" : "The Fairy Cabin allows you to recruit Fairies.",
+					"name" : "Fairy Cabin",
+					"cost" :
+					{
+						"gold" : 400,
+						"wood" : 5
+					},
+					"requires" : [ "fort" ],
+					"id" : 30
+				},
+				"dwellingLvl2" :
+				{
+					"description" : "The Arcane Laboratory allows you to recruit Fairy Enchantresses",
+					"name" : "Arcane Laboratory",
+					"cost" :
+					{
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"requires" : [ "dwellingLvl1" ],
+					"id" : 31
+				},
+				"dwellingLvl3" :
+				{
+					"description" : "The River Lodge allows you to recruit Fairy Nobles.",
+					"name" : "River Lodge",
+					"cost" :
+					{
+						"gold" : 1000,
+						"wood" : 5,
+						"crystal" : 2,
+						"gems" : 2
+					},
+					"requires" : [ "dwellingLvl2" ],
+					"id" : 32
+				},
+				"dwellingLvl4" :
+				{
+					"description" : "The Portal allows you to recruit Forest Dragons.",
+					"name" : "Portal",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 2500,
+						"ore" : 5
+					},
+					"requires" : [ "allOf", ["dwellingLvl1"], ["dwellingLvl3"] ],
+					"id" : 33
+				},
+				"dwellingLvl5" :
+				{
+					"description" : "The Dragons Hatchery allows you to recruit Flower Dragons.",
+					"name" : "Dragons Hatchery",
+					"cost" :
+					{
+						"gold" : 2500,
+						"wood" : 10,
+						"ore" : 5,
+						"crystal" : 5
+					},
+					"requires" : [ "allOf", ["dwellingLvl1"], ["dwellingLvl2"], ["dwellingLvl3"] ],
+					"id" : 34
+				},
+				"dwellingLvl6" :
+				{
+					"description" : "Dragons Nest allows you to recruit Serpent Dragons.",
+					"name" : "Dragons Nest",
+					"cost" :
+					{
+						"gold" : 3500,
+						"wood" : 10,
+						"mercury" : 5
+					},
+					"requires" : [ "allOf", ["dwellingLvl1"], ["dwellingLvl2"] ],
+					"id" : 35
+				},
+				"dwellingLvl7" :
+				{
+					"description" : "The Dragon Roost allows you to recruit Night Dragons.",
+					"name" : "Dragon Roost",
+					"cost" :
+					{
+						"gold" : 10000,
+						"ore" : 5,
+						"crystal" : 15
+					},
+					"requires" : [ "dwellingLvl6" ],
+					"id" : 36
+				},
+				"dwellingUpLvl1" :
+				{
+					"description" : "The Fairy House allows you to recruit Grassland Fairies.",
+					"name" : "Fairy House",
+					"cost" :
+					{
+						"gold" : 1000,
+						"wood" : 5
+					},
+					"id" : 37,
+					"requires" : [ "tavern" ],
+					"upgrades" : "dwellingLvl1"
+				},
+				"dwellingUpLvl2" :
+				{
+					"description" : "The Secret laboratory allows you to recruit Fairy Sorceresses",
+					"name" : "Secret laboratory ",
+					"cost" :
+					{
+						"gold" : 1000,
+						"wood" : 5,
+						"ore" : 5
+					},
+					"id" : 38,
+					"upgrades" : "dwellingLvl2"
+				},
+				"dwellingUpLvl3" :
+				{
+					"description" : "The River Mill allows you to recruit Royal Fairies.",
+					"name" : "River Mill",
+					"cost" :
+					{
+						"gold" : 1000,
+						"wood" : 5,
+						"crystal" : 2,
+						"gems" : 2
+					},
+					"id" : 39,
+					"upgrades" : "dwellingLvl3"
+				},
+				"dwellingUpLvl4" :
+				{
+					"description" : "The Ancient Portal allows you to recruit Swamp Dragons.",
+					"name" : "Ancient Portal",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 2500,
+						"ore" : 5
+					},
+					"id" : 40,
+					"requires" : [ "allOf", [ "mageGuild1"], ["dwellingUpLvl3"] ],
+					"upgrades" : "dwellingLvl4"
+				},
+				"dwellingUpLvl5" :
+				{
+					"description" : "The Rainbow Dragons Hatchery allows you to recruit Rainbow Dragons",
+					"name" : "Rainbow Dragons Hatchery",
+					"cost" :
+					{
+						"wood" : 5,
+						"gold" : 2000,
+						"ore" : 5,
+						"crystal" : 5
+					},
+					"id" : 41,
+					"requires" : [ "dwellingUpLvl4" ],
+					"upgrades" : "dwellingLvl5"
+				},
+				"dwellingUpLvl6" :
+				{
+					"description" : "Sharkans Roost allows you to recruit Sharkans.",
+					"name" : "Sharkans Roost",
+					"cost" :
+					{
+						"gold" : 3000,
+						"wood" : 10,
+						"mercury" : 10,
+						"gems" : 5
+					},
+					"id" : 42,
+					"upgrades" : "dwellingLvl6"
+				},
+				"dwellingUpLvl7" :
+				{
+					"description" : "The Dragon Roost allows you to recruit Midnight Dragons.",
+					"name" : "Upg. Dragon Roost",
+					"cost" :
+					{
+						"ore" : 10,
+						"gold" : 15000,
+						"crystal" : 20
+					},
+					"id" : 43,
+					"requires" : [ "mageGuild3" ],
+					"upgrades" : "dwellingLvl7"
+				}
+			},
+			"buildingsIcons" : "fairy/town-hall.def",
+			"creatures" : [
+				[ "ftFairy1", "ftFairy2" ],
+				[ "ftFench1", "ftFench2" ],
+				[ "ftNoble1", "ftNoble2" ],
+				[ "ftWisp1", "ftWisp2" ],
+				[ "ftHatchling1", "ftHatchling2" ],
+				[ "ftWyvern1", "ftWyvern2" ],
+				[ "ftDrag1", "ftDrag2" ]
+			],
+			"guildBackground" : "TPMAGE.bmp",
+			"guildSpells" : {
+				"bless"          : 2,
+				"bloodlust"      : 5,
+				"cure"           : 4,
+				"curse"          : 3,
+				"dispel"         : 10,
+				"haste"          : 10,
+				"magicArrow"     : 25,
+				"protectAir"     : 5,
+				"protectFire"    : 3,
+				"shield"         : 5,
+				"slow"           : 15,
+				"stoneSkin"      : 2,
+				"summonBoat"     : 5,
+				"viewAir"        : 3,
+				"viewEarth"      : 3,
+				"disguise"       : 2,
+				"disruptingRay"  : 8,
+				"fireWall"       : 3,
+				"fortune"        : 10,
+				"iceBolt"        : 10,
+				"lightningBolt"  : 35,
+				"precision"      : 6,
+				"quicksand"      : 4,
+				"removeObstacle" : 6,
+				"scuttleBoat"    : 4,
+				"visions"        : 2,
+				"weakness"       : 10,
+				"airShield"      : 2,
+				"antiMagic"      : 20,
+				"earthquake"     : 30,
+				"fireball"       : 2,
+				"forceField"     : 4,
+				"forgetfulness"  : 8,
+				"frostRing"      : 10,
+				"hypnotize"      : 2,
+				"landMine"       : 4,
+				"mirth"          : 2,
+				"misfortune"     : 4,
+				"protectEarth"   : 8,
+				"protectWater"   : 2,
+				"teleport"       : 2,
+				"berserk"        : 5,
+				"chainLightning" : 10,
+				"clone"          : 5,
+				"counterstrike"  : 5,
+				"fireShield"     : 5,
+				"frenzy"         : 5,
+				"inferno"        : 5,
+				"meteorShower"   : 5,
+				"prayer"         : 5,
+				"resurrection"   : 5,
+				"slayer"         : 5,
+				"sorrow"         : 5,
+				"townPortal"     : 15,
+				"waterWalk"      : 5,
+				"airElemental"   : 4,
+				"dimensionDoor"  : 15,
+				"earthElemental" : 10,
+				"fireElemental"  : 10,
+				"fly"            : 15,
+				"implosion"      : 15,
+				"magicMirror"    : 15,
+				"sacrifice"      : 11,
+				"waterElemental" : 5
+			},
+			"guildWindow" : "fairy/town-screen/mage-guild.bmp",
+			"hallBackground" : "TPTHBKFR",
+			"horde" : [ 0, -1 ],
+			"icons" : {
+				"village" : {
+					"normal" : {"small" : "fairy/icons/hall-small.bmp", "large" : "fairy/icons/hall-big.bmp" },
+					"built"  : {"small" : "fairy/icons/hall-builded-small.bmp", "large" : "fairy/icons/hall-builded-big.bmp" }
+				},
+				"fort" : {
+					"normal" : {"small" : "fairy/icons/fort-small.bmp", "large" : "fairy/icons/fort-big.bmp" },
+					"built"  : {"small" : "fairy/icons/fort-builded-small.bmp", "large" : "fairy/icons/fort-builded-big.bmp" }
+				}
+			},
+			"mapObject" : {
+				"filters" : {
+					"castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
+					"citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
+					"fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ]
+				},
+				"templates" : {
+					"capitol" : { "animation" : "fairy/map/capitol.def" },
+					"castle" : { "animation" : "fairy/map/castle.def" },
+					"citadel" : { "animation" : "fairy/map/citadel.def" },
+					"fort" : { "animation" : "fairy/map/fort.def" },
+					"village" : { "animation" : "fairy/map/village.def" }
+				}
+			},
+			"mageGuild" : 5,
+
+			"musicTheme" : "music/factions/fairyTown",
+			"names" : [
+				"Darkwood",
+				"Moonforest",
+				"Nightroot",
+				"Lunaraltar",
+				"Stellarmonolith",
+				"Secret Oak",
+				"Mystery Altar",
+				"Silverpine",
+				"Emerald River",
+				"Evening",
+				"Shadowhold",
+				"Crownaltar",
+				"Dusk Forests",
+				"Deepthicket",
+				"Black Orchard",
+				"Fullmoon"
+			],
+			"primaryResource" : "gems",
+			"siege" : {
+				"shooter" : "ftFench1",
+				"imagePrefix" : "fairy/siege/sgft",
+				"gate" :
+				{
+					"arch" : { "x" : 477, "y" : 238 },
+					"gate" : { "x" : 399, "y" : 274 }
+				},
+				"moat" :
+				{
+					"bank" : { "x" : 403, "y" : 80 },
+					"moat" : { "x" : 410, "y" : 90 }
+				},
+				"static" :
+				{
+					"background" : { "x" : 600, "y" : 49 },
+					"bottom" : { "x" : 512, "y" : 347 },
+					"top" : { "x" : 489, "y" : 79 }
+				},
+				"towers" :
+				{
+					"bottom" :
+					{
+						"battlement" : { "x" : 602, "y" : 500 },
+						"creature" : { "x" : 394, "y" : 299	},
+						"tower" : { "x" : 602, "y" : 500 }
+					},
+					"keep" :
+					{
+						"battlement" : { "x" : 720, "y" : 158 },
+						"creature" : { "x" : 526, "y" : -29 },
+						"tower" : { "x" : 720, "y" : 158 }
+					},
+					"top" :
+					{
+						"battlement" : { "x" : 557, "y" : 24 },
+						"creature" : { "x" : 342, "y" : -187 },
+						"tower" : { "x" : 569, "y" : 35 }
+					}
+				},
+				"walls" :
+				{
+					"bottom" : { "x" : 528, "y" : 350 },
+					"bottomMid" : { "x" : 469, "y" : 291 },
+					"upper" : { "x" : 524, "y" : 32 },
+					"upperMid" : { "x" : 470, "y" : 127 }
+				}
+			},
+			"structures" : {
+				"extraAnimation":
+				{
+				"animation" : "fairy/town-screen/buildings/fairyshrooms",
+				"x" : 25,
+				"y" : 279
+				},
+				"mageGuild1" :
+				{
+					"animation" : "fairy/town-screen/buildings/fmag1",
+					"area" : "fairy/town-screen/buildings-area/fmag1area",
+					"border" : "fairy/town-screen/buildings-border/fmag1",
+					"x" : 341,
+					"y" : 116,
+					"z" : -1
+				},
+				"mageGuild2" :
+				{
+					"animation" : "fairy/town-screen/buildings/fmag2",
+					"area" : "fairy/town-screen/buildings-area/fmag2area",
+					"border" : "fairy/town-screen/buildings-border/fmag2",
+					"x" : 341,
+					"y" : 97,
+					"z" : -1
+				},
+				"mageGuild3" :
+				{
+					"animation" : "fairy/town-screen/buildings/fmag3",
+					"area" : "fairy/town-screen/buildings-area/fmag3area",
+					"border" : "fairy/town-screen/buildings-border/fmag3",
+					"x" : 341,
+					"y" : 78,
+					"z" : -1
+				},
+				"mageGuild4" :
+				{
+					"animation" : "fairy/town-screen/buildings/fmag4",
+					"area" : "fairy/town-screen/buildings-area/fmag4area",
+					"border" : "fairy/town-screen/buildings-border/fmag4",
+					"x" : 340,
+					"y" : 62,
+					"z" : -1
+				},
+				"mageGuild5" :
+				{
+					"animation" : "fairy/town-screen/buildings/fmag5",
+					"area" : "fairy/town-screen/buildings-area/fmag5area",
+					"border" : "fairy/town-screen/buildings-border/fmag5",
+					"x" : 343,
+					"y" : 35,
+					"z" : -1
+				},
+				"tavern" :
+				{
+					"animation" : "fairy/town-screen/buildings/ftavern",
+					"area" : "fairy/town-screen/buildings-area/ftavern",
+					"border" : "fairy/town-screen/buildings-border/ftavern",
+					"x" : 508,
+					"y" : 189
+				},
+				"dock" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdock",
+					"area" : "fairy/town-screen/buildings-area/fdock",
+					"border" : "fairy/town-screen/buildings-border/fdock",
+					"x" : 617,
+					"y" : 280,
+					"z" : 3
+				},
+				"fort" :
+				{
+					"animation" : "fairy/town-screen/buildings/fcas1",
+					"area" : "fairy/town-screen/buildings-area/fcas1area",
+					"border" : "fairy/town-screen/buildings-border/fcas1",
+					"x" : 138,
+					"y" : 66
+				},
+				"citadel" :
+				{
+					"animation" : "fairy/town-screen/buildings/fcas2",
+					"area" : "fairy/town-screen/buildings-area/fcas2area",
+					"border" : "fairy/town-screen/buildings-border/fcas2",
+					"x" : 120,
+					"y" : 66,
+				},
+				"castle" :
+				{
+					"animation" : "fairy/town-screen/buildings/fcas3",
+					"area" : "fairy/town-screen/buildings-area/fcas3area",
+					"border" : "fairy/town-screen/buildings-border/fcas3",
+					"x" : 34,
+					"y" : 18
+				},
+				"villageHall" :
+				{
+					"animation" : "fairy/town-screen/buildings/fhall1",
+					"area" : "fairy/town-screen/buildings-area/fhall1area",
+					"border" : "fairy/town-screen/buildings-border/fhall1",
+					"x" : 468,
+					"y" : 76
+				},
+				"townHall" :
+				{
+					"animation" : "fairy/town-screen/buildings/fhall2",
+					"area" : "fairy/town-screen/buildings-area/fhall2area",
+					"border" : "fairy/town-screen/buildings-border/fhall2",
+					"x" : 482,
+					"y" : 56
+				},
+				"cityHall" :
+				{
+					"animation" : "fairy/town-screen/buildings/fhall3",
+					"area" : "fairy/town-screen/buildings-area/fhall3area",
+					"border" : "fairy/town-screen/buildings-border/fhall3",
+					"x" : 478,
+					"y" : 26
+				},
+				"capitol" :
+				{
+					"animation" : "fairy/town-screen/buildings/fhall4",
+					"area" : "fairy/town-screen/buildings-area/fhall4area",
+					"border" : "fairy/town-screen/buildings-border/fhall4",
+					"x" : 481,
+					"y" : 26
+				},
+				"marketplace" :
+				{
+					"animation" : "fairy/town-screen/buildings/fmarket",
+					"area" : "fairy/town-screen/buildings-area/fmarket",
+					"border" : "fairy/town-screen/buildings-border/fmarket",
+					"x" : 347,
+					"y" : 215,
+					"z" : 2
+				},
+				"resourceSilo" :
+				{
+					"animation" : "fairy/town-screen/buildings/fsilo",
+					"area" : "fairy/town-screen/buildings-area/fsilo",
+					"border" : "fairy/town-screen/buildings-border/fsilo",
+					"x" : 276,
+					"y" : 185,
+					"z" : 1
+				},
+				"blacksmith" :
+				{
+					"animation" : "fairy/town-screen/buildings/fsmith",
+					"area" : "fairy/town-screen/buildings-area/fsmith",
+					"border" : "fairy/town-screen/buildings-border/fsmith",
+					"x" : 382,
+					"y" : 252,
+					"z" : 4
+				},
+				"horde1" :
+				{
+					"animation" : "fairy/town-screen/buildings/fhorde1up",
+					"area" : "fairy/town-screen/buildings-area/fhorde1up",
+					"border" : "fairy/town-screen/buildings-border/fhorde1up",
+					"x" : 54,
+					"y" : 222,
+					"z" : 2,
+					"hidden" : true
+				},
+				"horde1Upgr" :
+				{
+					"animation" : "fairy/town-screen/buildings/fhorde1up",
+					"area" : "fairy/town-screen/buildings-area/fhorde1up",
+					"border" : "fairy/town-screen/buildings-border/fhorde1up",
+					"x" : 54,
+					"y" : 222,
+					"z" : 2,
+					"hidden" : true
+				},
+				"boat" :
+				{
+					"animation" : "fairy/town-screen/buildings/fboat",
+					"area" : "fairy/town-screen/buildings-area/fboat",
+					"border" : "fairy/town-screen/buildings-border/fboat",
+					"x" : 617,
+					"y" : 280,
+					"z" : 4
+				},
+				"special1" :
+				{
+					"animation" : "fairy/town-screen/buildings/fspecial1",
+					"area" : "fairy/town-screen/buildings-area/fspecial1",
+					"border" : "fairy/town-screen/buildings-border/fspecial1",
+					"x" : 18,
+					"y" : 0,
+					"z" : -1
+				},
+				"special2" :
+				{
+					"animation" : "fairy/town-screen/buildings/fspecial2",
+					"area" : "fairy/town-screen/buildings-area/fspecial2",
+					"border" : "fairy/town-screen/buildings-border/fspecial2",
+					"x" : 307,
+					"y" : 61,
+					"z" : -2
+				},
+				"special3" :
+				{
+					"animation" : "fairy/town-screen/buildings/fspecial3",
+					"area" : "fairy/town-screen/buildings-area/fspecial3",
+					"border" : "fairy/town-screen/buildings-border/fspecial3",
+					"x" : 247,
+					"y" : 275,
+					"z" : 4
+				},
+				"grail" :
+				{
+					"animation" : "fairy/town-screen/buildings/fgrail",
+					"area" : "fairy/town-screen/buildings-area/fgrail",
+					"border" : "fairy/town-screen/buildings-border/fgrail",
+					"x" : 410,
+					"y" : 88
+				},
+				"dwellingLvl1" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell1",
+					"area" : "fairy/town-screen/buildings-area/fdwell1",
+					"border" : "fairy/town-screen/buildings-border/fdwell1",
+					"x" : 70,
+					"y" : 222,
+					"z" : 3
+				},
+				"dwellingLvl2" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell2",
+					"area" : "fairy/town-screen/buildings-area/fdwell2",
+					"border" : "fairy/town-screen/buildings-border/fdwell2",
+					"x" : 502,
+					"y" : 223
+				},
+				"dwellingLvl3" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell3",
+					"area" : "fairy/town-screen/buildings-area/fdwell3area",
+					"border" : "fairy/town-screen/buildings-border/fdwell3border",
+					"x" : 0,
+					"y" : 187,
+					"z" : 2
+				},
+				"dwellingLvl4" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell4",
+					"area" : "fairy/town-screen/buildings-area/fdwell4",
+					"border" : "fairy/town-screen/buildings-border/fdwell4",
+					"x" : 612,
+					"y" : 210,
+					"z" : 2
+				},
+				"dwellingLvl5" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell5",
+					"area" : "fairy/town-screen/buildings-area/fdwell5",
+					"border" : "fairy/town-screen/buildings-border/fdwell5",
+					"x" : 206,
+					"y" : 207,
+					"z" : 3
+				},
+				"dwellingLvl6" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell6",
+					"area" : "fairy/town-screen/buildings-area/fdwell6",
+					"border" : "fairy/town-screen/buildings-border/fdwell6",
+					"x" : 0,
+					"y" : 31,
+					"z" : -1
+				},
+				"dwellingLvl7" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell7",
+					"area" : "fairy/town-screen/buildings-area/fdwell7",
+					"border" : "fairy/town-screen/buildings-border/fdwell7",
+					"x" : 662,
+					"y" : 25
+				},
+				"dwellingUpLvl1" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell1up",
+					"area" : "fairy/town-screen/buildings-area/fdwell1up",
+					"border" : "fairy/town-screen/buildings-border/fdwell1up",
+					"x" : 54,
+					"y" : 222,
+					"z" : 3
+				},
+				"dwellingUpLvl2" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell2up",
+					"area" : "fairy/town-screen/buildings-area/fdwell2up",
+					"border" : "fairy/town-screen/buildings-border/fdwell2up",
+					"x" : 500,
+					"y" : 223
+				},
+				"dwellingUpLvl3" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell3up",
+					"area" : "fairy/town-screen/buildings-area/fdwell3uparea",
+					"border" : "fairy/town-screen/buildings-border/fdwell3upborder",
+					"x" : 0,
+					"y" : 179,
+					"z" : 2
+				},
+				"dwellingUpLvl4" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell4up",
+					"area" : "fairy/town-screen/buildings-area/fdwell4up",
+					"border" : "fairy/town-screen/buildings-border/fdwell4up",
+					"x" : 612,
+					"y" : 210,
+					"z" : 2
+				},
+				"dwellingUpLvl5" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell5up",
+					"area" : "fairy/town-screen/buildings-area/fdwell5up",
+					"border" : "fairy/town-screen/buildings-border/fdwell5up",
+					"x" : 222,
+					"y" : 171,
+					"z" : 3
+				},
+				"dwellingUpLvl6" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell6up",
+					"area" : "fairy/town-screen/buildings-area/fdwell6up",
+					"border" : "fairy/town-screen/buildings-border/fdwell6up",
+					"x" : 0,
+					"y" : 30,
+					"z" : -1
+				},
+				"dwellingUpLvl7" :
+				{
+					"animation" : "fairy/town-screen/buildings/fdwell7up",
+					"area" : "fairy/town-screen/buildings-area/fdwell7up",
+					"border" : "fairy/town-screen/buildings-border/fdwell7up",
+					"x" : 661,
+					"y" : 23
+				}
+			},
+		"tavernVideo" : "TAVERN.BIK",
+		"townBackground" : "fairy/town-screen/background.bmp",
+		"warMachine" : "ftStoneAegis",
+		"moatDamage" : 90,
+		"hallSlots" : [
+				[
+					[ "villageHall", "townHall", "cityHall", "capitol" ],
+					[ "fort", "citadel", "castle" ],
+					[ "tavern" ],
+					[ "blacksmith" ]
+				],
+				[
+					[ "marketplace", "resourceSilo" ],
+					[ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4", "mageGuild5" ],
+					[ "dock" ]
+				],
+				[
+					[ "special1" ],
+					[ "special2", "special3" ],
+                                [ "horde1", "horde1Upgr" ]
+				],
+				[
+					[ "dwellingLvl1", "dwellingUpLvl1" ],
+					[ "dwellingLvl2", "dwellingUpLvl2" ],
+					[ "dwellingLvl3", "dwellingUpLvl3" ],
+					[ "dwellingLvl4", "dwellingUpLvl4" ]
+				],
+				[
+					[ "dwellingLvl5", "dwellingUpLvl5" ],
+					[ "dwellingLvl6", "dwellingUpLvl6" ],
+					[ "dwellingLvl7", "dwellingUpLvl7" ]
+				]
+			]
+		}
+	}
+}

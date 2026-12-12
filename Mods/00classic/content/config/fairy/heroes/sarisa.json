@@ -1,0 +1,60 @@
+{
+  "ftSarisa": {
+    "class": "hunter",
+    "female": false,
+    "texts": {
+      "name": "Sarisa",
+      "biography": "Legend has it Sarisa was born during the worst blizzard the world had ever known. It is said that the gods blessed her during that storm, granting her the ability to blind her enemies the way the storm blinded all caught within it.",
+      "specialty": {
+        "description": "Blind reduces the target's retaliation damage by an additional 3, 2 or 1 percentage points for creature tiers 1–2, 3–4 or 5–6, respectively. No extra reduction applies to tier 7. Sarisa starts without a spellbook.",
+        "tooltip": "{Blind}\n\nBlind reduces the target's retaliation damage by an additional 3, 2 or 1 percentage points for creature tiers 1–2, 3–4 or 5–6, respectively. No extra reduction applies to tier 7. Sarisa starts without a spellbook.",
+        "name": "Blind"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairyClassic/heroes/sargh/Un32Warl.png",
+      "specialtyLarge": "fairyClassic/heroes/sargh/Un44Warl.png",
+      "large": "fairyClassic/heroes/sargh/hpl291.png",
+      "small": "fairyClassic/heroes/sargh/hps291.png"
+    },
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftNoble1",
+        "max": 7,
+        "min": 2
+      },
+      {
+        "creature": "ftWyvern1",
+        "max": 1,
+        "min": 1
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "armorer"
+      },
+      {
+        "level": "basic",
+        "skill": "offence"
+      }
+    ],
+    "specialty": {
+      "spellFixedAdditive": "blind",
+      "spellFixedValues": [
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        0
+      ]
+    }
+  }
+}

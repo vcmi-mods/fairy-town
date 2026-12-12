@@ -1,0 +1,187 @@
+{
+  "ftWyvern2": {
+    "name": {
+      "plural": "Sharkans",
+      "singular": "Sharkan"
+    },
+    "advMapAmount": {
+      "max": 10,
+      "min": 5
+    },
+    "faction": "fairy",
+    "aiValue": 1300,
+    "doubleWide": true,
+    "attack": 16,
+    "cost": {
+      "gold": 950
+    },
+    "damage": {
+      "max": 20,
+      "min": 14
+    },
+    "defense": 12,
+    "fightValue": 1050,
+    "graphics": {
+      "animation": "fairyClassic/battle/creatures/fwyvern2.def",
+      "map": "fairyClassic/map/creatures/mapfwyvern2.def",
+      "iconSmall": "fairyClassic/iconsSmall/creatures/fwyvern2.png",
+      "iconLarge": "fairyClassic/iconsBig/creatures/fwyvern2.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      }
+    },
+    "growth": 4,
+    "hitPoints": 65,
+    "level": 6,
+    "sound": {
+      "attack": "WYVNATTK.wav",
+      "defend": "WYVNDFND.wav",
+      "killed": "WYVNKILL.wav",
+      "move": "WYVNMOVE.wav",
+      "wince": "WYVNWNCE.wav"
+    },
+    "speed": 8,
+    "abilities": {
+      "canFly": {
+        "type": "FLYING"
+      },
+      "spellAfterAttack": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.poison",
+        "val": 18,
+        "addInfo": 3
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "attack"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "bonus": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "defence"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMin"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          4,
+          4,
+          5,
+          5
+        ]
+      },
+      {
+        "bonus": {
+          "type": "CREATURE_DAMAGE",
+          "subtype": "creatureDamageMax"
+        },
+        "values": [
+          1,
+          1,
+          2,
+          2,
+          3,
+          4,
+          4,
+          5,
+          5,
+          6
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACK_HEALTH",
+          "valueType": "PERCENT_TO_BASE"
+        },
+        "values": [
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21,
+          24,
+          27,
+          30
+        ]
+      },
+      {
+        "bonus": {
+          "type": "SPELL_AFTER_ATTACK",
+          "subtype": "spell.poison",
+          "addInfo": 3
+        },
+        "values": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11,
+          12
+        ]
+      }
+    ]
+  }
+}

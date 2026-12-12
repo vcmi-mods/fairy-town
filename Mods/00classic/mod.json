@@ -1,0 +1,77 @@
+{
+  "name": "00 - Fairy Classic",
+  "description": "The rediscovered dragon-era Fairy Town, distributed as v1.2.1 (original manifest v1.2). Preserves the historic army and town artwork.",
+  "author": "New fairy Team, mod : Kuririn, zeryss, Draeganfire, avatar",
+  "contact": "http://forum.vcmi.eu/index.php",
+  "version": "1.2.1",
+  "modType": "Town",
+  "factions": [
+    "config/fairy/town"
+  ],
+  "creatures": [
+    "config/fairy/creatures/fairy1.json",
+    "config/fairy/creatures/fairy2.json",
+    "config/fairy/creatures/fench1.json",
+    "config/fairy/creatures/fench2.json",
+    "config/fairy/creatures/witch.json",
+    "config/fairy/creatures/priestess.json",
+    "config/fairy/creatures/fnoble1.json",
+    "config/fairy/creatures/fnoble2.json",
+    "config/fairy/creatures/fnoble3.json",
+    "config/fairy/creatures/wisp1.json",
+    "config/fairy/creatures/wisp2.json",
+    "config/fairy/creatures/hatchling1.json",
+    "config/fairy/creatures/hatchling2.json",
+    "config/fairy/creatures/fwyvern1.json",
+    "config/fairy/creatures/fwyvern2.json",
+    "config/fairy/creatures/fdrag1.json",
+    "config/fairy/creatures/fdrag2.json",
+    "config/fairy/creatures/StoneAegis.json",
+    "config/fairy/creatures/fcommander.json",
+    "config/fairy/creatures/wiki.json"
+  ],
+  "artifacts": [
+    "config/fairy/artifacts/StoneAegisArt.json"
+  ],
+  "heroClasses": [
+    "config/fairy/classes/diviner.json",
+    "config/fairy/classes/keeper.json"
+  ],
+  "heroes": [
+    "config/fairy/heroes/abrisa.json",
+    "config/fairy/heroes/arina.json",
+    "config/fairy/heroes/elrisa.json",
+    "config/fairy/heroes/kylina.json",
+    "config/fairy/heroes/losina.json",
+    "config/fairy/heroes/meri.json",
+    "config/fairy/heroes/mia.json",
+    "config/fairy/heroes/ola.json",
+    "config/fairy/heroes/sarisa.json",
+    "config/fairy/heroes/seliva.json",
+    "config/fairy/heroes/sheli.json",
+    "config/fairy/heroes/sinara.json",
+    "config/fairy/heroes/siniri.json",
+    "config/fairy/heroes/uliri.json",
+    "config/fairy/heroes/aarela.json",
+    "config/fairy/heroes/zerela.json",
+    "config/fairy/heroes/zeria.json"
+  ],
+  "objects": [
+    "config/fairy/dwellings.json",
+    "config/fairy/banks/FairiesBank.json"
+  ],
+  "compatibility": {
+    "min": "1.8.0"
+  },
+  "keepDisabled": true,
+  "conflicts": [
+    "fairy-town.01renaissance",
+    "fairy-town.02highlands",
+    "fairy-town.04modern",
+    "fairy-town.03reformation"
+  ],
+  "spells": [
+    "config/fairy/spells/moat.json",
+    "config/fairy/spells/rainbowDispel.json"
+  ]
+}

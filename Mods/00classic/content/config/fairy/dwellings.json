@@ -1,0 +1,171 @@
+{
+  "core:creatureGeneratorCommon": {
+    "types": {
+      "ftFairyCabin": {
+        "name": "Fairy House",
+        "creatures": [
+          [
+            "ftFairy1"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-1.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "ftArcane": {
+        "name": "Arcane Laboratory",
+        "creatures": [
+          [
+            "ftFench1"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-2.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VBA"
+            ]
+          }
+        }
+      },
+      "ftRiverLodge": {
+        "name": "River Lodge",
+        "creatures": [
+          [
+            "ftNoble1"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-3.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VBA"
+            ]
+          }
+        }
+      },
+      "ftPortal": {
+        "name": "Portal",
+        "creatures": [
+          [
+            "ftWisp1"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-4.def",
+            "mask": [
+              "VVV",
+              "VBB",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "ftDragonHatchery": {
+        "name": "Dragon Hatchery",
+        "creatures": [
+          [
+            "ftHatchling1"
+          ]
+        ],
+        "guards": true,
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-5.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "ftDragonNest": {
+        "name": "Dragon Nest",
+        "creatures": [
+          [
+            "ftWyvern1"
+          ]
+        ],
+        "guards": true,
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-6.def",
+            "mask": [
+              "VVV",
+              "VBV",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "ftDragonRoost": {
+        "name": "Dragon Roost",
+        "creatures": [
+          [
+            "ftDrag1"
+          ]
+        ],
+        "guards": true,
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-7.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VAB"
+            ]
+          }
+        }
+      },
+      "ftMagicTower": {
+        "name": "Magic Tower",
+        "creatures": [
+          [
+            "ftWitch"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-8.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VBA"
+            ]
+          }
+        }
+      },
+      "ftMagicTemple": {
+        "name": "Magic Temple",
+        "creatures": [
+          [
+            "ftPriestess"
+          ]
+        ],
+        "templates": {
+          "default": {
+            "animation": "fairyClassic/map/dwellings/dwelling-10.def",
+            "mask": [
+              "VVV",
+              "VVV",
+              "VAB"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

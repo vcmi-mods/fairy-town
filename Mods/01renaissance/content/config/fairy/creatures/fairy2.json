@@ -1,0 +1,202 @@
+{
+  "ftFairy2": {
+    "name": {
+      "plural": "Faeries",
+      "singular": "Faerie"
+    },
+    "advMapAmount": {
+      "max": 30,
+      "min": 20
+    },
+    "faction": "fairy",
+    "aiValue": 78,
+    "attack": 3,
+    "cost": {
+      "gold": 40
+    },
+    "damage": {
+      "max": 3,
+      "min": 1
+    },
+    "defense": 2,
+    "fightValue": 62,
+    "graphics": {
+      "animation": "fairy/battle/creatures/CFar02.def",
+      "map": "fairy/map/creatures/mapfairy2.def",
+      "iconSmall": "fairy/iconsSmall/creatures/fay02.png",
+      "iconLarge": "fairy/iconsBig/creatures/fairy02.png",
+      "timeBetweenFidgets": 1,
+      "animationTime": {
+        "walk": 1,
+        "attack": 1,
+        "idle": 10
+      }
+    },
+    "growth": 20,
+    "hitPoints": 4,
+    "horde": 8,
+    "level": 1,
+    "sound": {
+      "attack": "PIXIATTK.wav",
+      "defend": "PIXIDFND.wav",
+      "killed": "PIXIKILL.wav",
+      "move": "PIXIMOVE.wav",
+      "wince": "PIXIWNCE.wav"
+    },
+    "speed": 9,
+    "abilities": {
+      "spellAfterAttack": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.slow",
+        "val": 20
+      },
+      "canFly": {
+        "type": "FLYING"
+      }
+    },
+    "stackExperience": [
+      {
+        "bonus": {
+          "subtype": "attack",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "defence",
+          "type": "PRIMARY_SKILL"
+        },
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMin",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "subtype": "creatureDamageMax",
+          "type": "CREATURE_DAMAGE"
+        },
+        "values": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "STACKS_SPEED"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "skeleton"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "HATE",
+          "subtype": "skeletonWarrior"
+        },
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      {
+        "bonus": {
+          "type": "MAGIC_RESISTANCE"
+        },
+        "values": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ]
+      }
+    ]
+  }
+}

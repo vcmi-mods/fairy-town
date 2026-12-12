@@ -1,0 +1,51 @@
+{
+  "ftB_ftMeri": {
+    "class": "hunter",
+    "female": true,
+    "texts": {
+      "name": "Meri",
+      "biography": "Meri is one of the finest explorers ever to travel the realm, able to find the quickest paths with ease.",
+      "specialty": {
+        "description": "Increases the effect of Logistics by 5% per hero level, relative to the skill's normal effect.",
+        "tooltip": "{Logistics}\r\n\r\nIncreases the effect of Logistics by 5% per hero level, relative to the skill's normal effect.",
+        "name": "Logistics"
+      }
+    },
+    "images": {
+      "specialtySmall": "fairy/heroes/mrimm/un32logi.png",
+      "specialtyLarge": "fairy/heroes/mrimm/un44logi.png",
+      "large": "fairy/heroes/mrimm/hpl285.png",
+      "small": "fairy/heroes/mrimm/hps285.png"
+    },
+    "army": [
+      {
+        "creature": "ftFairy1",
+        "max": 30,
+        "min": 20
+      },
+      {
+        "creature": "ftFench1",
+        "max": 10,
+        "min": 8
+      },
+      {
+        "creature": "ftNoble1",
+        "max": 6,
+        "min": 4
+      }
+    ],
+    "skills": [
+      {
+        "level": "basic",
+        "skill": "logistics"
+      },
+      {
+        "level": "basic",
+        "skill": "pathfinding"
+      }
+    ],
+    "specialty": {
+      "secondary": "logistics"
+    }
+  }
+}
